@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         📱 Crack Mobile Utility (모바일 유틸 합본)
 // @namespace    crack-mobile-utility
-// @version      4.12.0
-// @description  4.12.0: 프로필 매니저 통합(키워드 검색·보관함·메모, 독립 ON/OFF, 공용 DOM 감시 재사용, 캐릭터 채팅 경로 지원). 4.11.4: 채팅목록 최근 대화순 정렬, 카드 전체 색 배경·테두리, 답변 완료 시 최근 대화 시각 반영. 4.11.2: 다른 버튼을 가리던 채팅목록 플로팅 버튼 제거, 톱니바퀴 설정 → 채팅 목록에서만 열기. 4.11.1: 답변 완성 때 자동 스크롤 막기(PC 상태 제어 방식), 전송·맨 아래 버튼 잠시 허용, 방 이동/해제 시 원복. 4.11.0: 모바일 채팅 한눈에 보기·검색·색·보관함 이동/정리·갈래 기록/지도, 40개씩 표시·보관함 지연 조회·닫을 때 읽기 중단. 4.10.0: 모바일 알림 탭(답변 완성·소리·요약 업데이트·크랙 새 알림·출석·설정 변경), 기존 통신 감시 재사용·추가 폴링 없음. 4.9.3: 크랙 모델 정보에 아르곤이 누락돼도 라디오존데 설정·조회 목록에 G4A 유지. 4.9.2: 라디오존데 아르곤(G4A) 추가, 최신 statistics 모델 목록 조회, 알려진 모델의 과거 실패 캐시 우선순위 수정. 4.9.1: 소설/채팅 전환을 새로고침 없이 바로(PC 합본과 같은 방식, 저장 실패 때는 되돌림), 로그 캡처 글 폭 넓힘(설정 '글 폭' 좁게·보통·넓게, 기본 480), 문단 앞 −·이름표 옆 × 로 빼고 + 로 되살리기, 미리보기·결과 화면이 상하좌우로 밀리거나 확대되던 것 잠금. 4.9.0: 로그 캡처 새로 짬 — 마지막 턴·최근 3턴·범위·유저 제외로 고르기, 미리보기가 곧 결과(문단·이름표 눌러 빼기·되돌리기·쪽 나뉨 점선), 나눠서(1080px 여러 장) 또는 한 장(아이폰 한도보다 길면 토막으로 그려 PNG 하나로 이어 붙임), 아이폰은 공유 창으로 사진 앱에 바로 저장, PNG·WebP, 테마 5개 다듬음(성좌 새 장식·스펙시트 여백), 외부 라이브러리 없이 직접 그림, 카메라 아이콘 새로. 4.8.0: 긴 방 가볍게 — 오래된 대화 숨기기(남길 최근 대화 턴 수)·화면 밖 메시지 그리기 생략(PC 합본에서 옮김, 접기·펼치기는 손을 떼고 멈췄을 때만·보던 자리 유지). 4.7.0: 라존데를 크랙 모델과 겹치는 모델만·크랙 순서·크랙 아이콘으로(양쪽 새 모델 자동), 울트라챗 등 새 모델 아이콘 '?'·모델 숨기기 창 중복 수정, 보낸 뒤·탭 다녀온 뒤 테마 풀림 수정, 미니사이드바 모델 그림 크기, 모델 버튼 자리 계정별(입력창 오른쪽·왼쪽·방 위쪽 바) 대응, 라존데 요청 줄이기(묶음 20개). 4.6.3: 미니사이드바 모델 버튼에 지금 모델 이미지 표시. 4.6.2: 10/13 크랙 개편 대응(모델 버튼이 전송 버튼 옆으로 이동 — 미니사이드바 모델 버튼을 켜면 원래 버튼은 숨김, 로어 버튼 자리), 라디오존데를 한 번에 받기(모델마다 따로 묻지 않음). 4.6.1: 최신 메시지 기준 초안 전송 확인, 완료·삭제 배지 부분 갱신, 대시보드 중복 DOM 교체 감소. 4.6.0: 9/30 크랙 개편 대응(분기 방 배지·전송 감지·초안 정리·캐릭터 채팅·유저노트 길게 눌러 선택), 긴 방·홈·방 이동 반복 작업과 메모리 누수 최적화, 라디오존데 복구(CDN 직접 조회·신규 모델 자동 추가·GM.xmlHttpRequest 호환)와 줄 간격 고정, 미니사이드바 문체 변경, 정보바 숫자 애니메이션, 전체화면·입력창 펼치기 SVG 아이콘. 허브 SVG 복원, 모델 맨 왼쪽 배치 및 전환 버튼 간격 수정. 미니사이드바 다크/라이트·소설/채팅 전환. 코드블록 자동 줄바꿈, 라이트 테마 코드·보조 글자 대비 수정, 테마 판별 통일, DOM·캐시·라디오존데 반복 처리 최적화. 모바일용 합본: 입력창 설정·초안 자동 저장·입력 글자수 카운터·우측 상단 펼치기 버튼, 상단바 접기, 빈 전송 방지, 엔딩 버튼 숨김, 와이드뷰, 글씨/이미지 크기, 썸네일 움짤 정지, 라디오존데 인라인, 대시보드 원본식 정보바/미니사이드바(게임 HUD·모바일 삽화·Wish RP Manager 바로가기 포함), 글자수·시간 배지·답변별 모델·실측 크래커, 메시지 길게 누르기 메뉴, 로그 캡처, 외부 테마 자동 공존
+// @version      4.12.1
+// @description  4.12.1: KST 자정 출석 재조회·선택형 자동 수령·복귀 확인·중복 방지·수동 대체. 4.12.0: 프로필 매니저 통합(키워드 검색·보관함·메모, 독립 ON/OFF, 공용 DOM 감시 재사용, 캐릭터 채팅 경로 지원). 4.11.4: 채팅목록 최근 대화순 정렬, 카드 전체 색 배경·테두리, 답변 완료 시 최근 대화 시각 반영. 4.11.2: 다른 버튼을 가리던 채팅목록 플로팅 버튼 제거, 톱니바퀴 설정 → 채팅 목록에서만 열기. 4.11.1: 답변 완성 때 자동 스크롤 막기(PC 상태 제어 방식), 전송·맨 아래 버튼 잠시 허용, 방 이동/해제 시 원복. 4.11.0: 모바일 채팅 한눈에 보기·검색·색·보관함 이동/정리·갈래 기록/지도, 40개씩 표시·보관함 지연 조회·닫을 때 읽기 중단. 4.10.0: 모바일 알림 탭(답변 완성·소리·요약 업데이트·크랙 새 알림·출석·설정 변경), 기존 통신 감시 재사용·추가 폴링 없음. 4.9.3: 크랙 모델 정보에 아르곤이 누락돼도 라디오존데 설정·조회 목록에 G4A 유지. 4.9.2: 라디오존데 아르곤(G4A) 추가, 최신 statistics 모델 목록 조회, 알려진 모델의 과거 실패 캐시 우선순위 수정. 4.9.1: 소설/채팅 전환을 새로고침 없이 바로(PC 합본과 같은 방식, 저장 실패 때는 되돌림), 로그 캡처 글 폭 넓힘(설정 '글 폭' 좁게·보통·넓게, 기본 480), 문단 앞 −·이름표 옆 × 로 빼고 + 로 되살리기, 미리보기·결과 화면이 상하좌우로 밀리거나 확대되던 것 잠금. 4.9.0: 로그 캡처 새로 짬 — 마지막 턴·최근 3턴·범위·유저 제외로 고르기, 미리보기가 곧 결과(문단·이름표 눌러 빼기·되돌리기·쪽 나뉨 점선), 나눠서(1080px 여러 장) 또는 한 장(아이폰 한도보다 길면 토막으로 그려 PNG 하나로 이어 붙임), 아이폰은 공유 창으로 사진 앱에 바로 저장, PNG·WebP, 테마 5개 다듬음(성좌 새 장식·스펙시트 여백), 외부 라이브러리 없이 직접 그림, 카메라 아이콘 새로. 4.8.0: 긴 방 가볍게 — 오래된 대화 숨기기(남길 최근 대화 턴 수)·화면 밖 메시지 그리기 생략(PC 합본에서 옮김, 접기·펼치기는 손을 떼고 멈췄을 때만·보던 자리 유지). 4.7.0: 라존데를 크랙 모델과 겹치는 모델만·크랙 순서·크랙 아이콘으로(양쪽 새 모델 자동), 울트라챗 등 새 모델 아이콘 '?'·모델 숨기기 창 중복 수정, 보낸 뒤·탭 다녀온 뒤 테마 풀림 수정, 미니사이드바 모델 그림 크기, 모델 버튼 자리 계정별(입력창 오른쪽·왼쪽·방 위쪽 바) 대응, 라존데 요청 줄이기(묶음 20개). 4.6.3: 미니사이드바 모델 버튼에 지금 모델 이미지 표시. 4.6.2: 10/13 크랙 개편 대응(모델 버튼이 전송 버튼 옆으로 이동 — 미니사이드바 모델 버튼을 켜면 원래 버튼은 숨김, 로어 버튼 자리), 라디오존데를 한 번에 받기(모델마다 따로 묻지 않음). 4.6.1: 최신 메시지 기준 초안 전송 확인, 완료·삭제 배지 부분 갱신, 대시보드 중복 DOM 교체 감소. 4.6.0: 9/30 크랙 개편 대응(분기 방 배지·전송 감지·초안 정리·캐릭터 채팅·유저노트 길게 눌러 선택), 긴 방·홈·방 이동 반복 작업과 메모리 누수 최적화, 라디오존데 복구(CDN 직접 조회·신규 모델 자동 추가·GM.xmlHttpRequest 호환)와 줄 간격 고정, 미니사이드바 문체 변경, 정보바 숫자 애니메이션, 전체화면·입력창 펼치기 SVG 아이콘. 허브 SVG 복원, 모델 맨 왼쪽 배치 및 전환 버튼 간격 수정. 미니사이드바 다크/라이트·소설/채팅 전환. 코드블록 자동 줄바꿈, 라이트 테마 코드·보조 글자 대비 수정, 테마 판별 통일, DOM·캐시·라디오존데 반복 처리 최적화. 모바일용 합본: 입력창 설정·초안 자동 저장·입력 글자수 카운터·우측 상단 펼치기 버튼, 상단바 접기, 빈 전송 방지, 엔딩 버튼 숨김, 와이드뷰, 글씨/이미지 크기, 썸네일 움짤 정지, 라디오존데 인라인, 대시보드 원본식 정보바/미니사이드바(게임 HUD·모바일 삽화·Wish RP Manager 바로가기 포함), 글자수·시간 배지·답변별 모델·실측 크래커, 메시지 길게 누르기 메뉴, 로그 캡처, 외부 테마 자동 공존
 // @author       Assistant
 // @downloadURL  (local experimental build)
 // @updateURL    (local experimental build)
@@ -37,7 +37,7 @@
 
 (() => {
     'use strict';
-    const VERSION = '4.12.0';
+    const VERSION = '4.12.1';
     const CMU_RUNTIME_ATTR = 'data-cmu-runtime-version';
     const CMU_RUNTIME_KEY = '__CRACK_MOBILE_UTILITY_RUNTIME__';
     const runtimeRoot = document.documentElement;
@@ -285,7 +285,7 @@
         logCaptureOneImage: false,
         logCaptureNoUser: false,
         settingsTabLabels: true,
-        notifyDone: true, notifySound: false, notifySummary: true, notifyCrack: true, notifyAttend: true, notifySettings: true,
+        notifyDone: true, notifySound: false, notifySummary: true, notifyCrack: true, notifyAttend: true, notifyAttendAuto: false, notifySettings: true,
         chatList: true, chatListCurrent: true, chatListColors: true, chatListBranch: true,
         scrollLock: true,
         foldOldTurns: true,
@@ -607,6 +607,7 @@
             normalizeLogCaptureRules(source.logCaptureRulesReplace || '').forEach(rule => migrated.push(rule));
             captureRules = migrated;
         }
+        merged.notifyAttendAuto = merged.notifyAttendAuto === true;
         merged.logCaptureRules = captureRules;
         Reflect.deleteProperty(merged, 'logCaptureRulesRemove');
         Reflect.deleteProperty(merged, 'logCaptureRulesReplace');
@@ -7662,7 +7663,7 @@
         { id: 'message', icon: Q_ICONS.message, label: '길게 누르기', keys: ['messageLongPressMenu'] },
         { id: 'theme', icon: Q_ICONS.theme, label: '테마', keys: ['themeSkin'] },
         { id: 'chatlist', icon: Q_ICONS.ui, label: '채팅 목록', keys: ['chatList', 'chatListCurrent', 'chatListColors', 'chatListBranch'] },
-        { id: 'notify', icon: Q_ICONS.ui, label: '알림', keys: ['notifyDone', 'notifySound', 'notifySummary', 'notifyCrack', 'notifyAttend', 'notifySettings'] },
+        { id: 'notify', icon: Q_ICONS.ui, label: '알림', keys: ['notifyDone', 'notifySound', 'notifySummary', 'notifyCrack', 'notifyAttend', 'notifyAttendAuto', 'notifySettings'] },
         { id: 'radiosonde', icon: Q_ICONS.radio, label: '라존데', keys: ['radiosonde'] },
         { id: 'dashboard', icon: Q_ICONS.dash, label: '대시보드', keys: ['dashboard', 'dashboardNumberAnimation', 'dashboardSidebar'] },
         { id: 'badge', icon: Q_ICONS.badge, label: '배지', keys: ['badgeChars', 'badgeTime', 'modelIcon', 'answerCost'] },
@@ -9852,7 +9853,7 @@
     // 4.10.0: PC 알림을 모바일에 이식. 추가 폴링/소켓 없이 기존 응답 감시와 세션 이벤트를 사용한다.
     var CMU_NOTE;
     function cmuNoteState() {
-        if (!CMU_NOTE) CMU_NOTE = { room: '', session: null, offs: [], probeAt: 0, pending: new Map(), seen: new Map(), lastDone: 0, asked: new Set(), status: '', busy: false, audio: null, box: null };
+        if (!CMU_NOTE) CMU_NOTE = { room: '', session: null, offs: [], probeAt: 0, pending: new Map(), seen: new Map(), lastDone: 0, asked: new Set(), status: '', busy: false, audio: null, box: null, attend: { owner: '', day: -1, epoch: 0, due: 0, timer: 0, armedAt: 0, checking: false, checks: 0, auto: false, confirmed: false, failed: false, successUntil: 0, successTimer: 0 } };
         return CMU_NOTE;
     }
     function cmuNoteOn(key) { return shouldRun() && settings['notify' + key] === true; }
@@ -9889,6 +9890,7 @@
         else cmuNoteToast(kind, text, action);
     }
     function cmuNoteBack() {
+        cmuAttendSync();
         if (cmuNoteAway()) return;
         cmuNoteTitle(false);
         const st = cmuNoteState();
@@ -9948,7 +9950,7 @@
             const u = new URL(String(value), location.href), m = String(method || 'GET').toUpperCase();
             if (u.hostname !== 'crack-api.wrtn.ai') return null;
             if (cmuNoteOn('Crack') && m === 'GET' && u.pathname === '/crack-api/alarm/check') return { kind: 'Crack', method: m };
-            if (cmuNoteOn('Attend') && ['GET', 'POST'].includes(m) && u.pathname === '/crack-cash/attendance') return { kind: 'Attend', method: m };
+            if (cmuNoteOn('Attend') && ['GET', 'POST'].includes(m) && u.pathname === '/crack-cash/attendance') return { kind: 'Attend', method: m, attendOwner: cmuAttendOwner(), attendDay: cmuAttendDay() };
         } catch (_) {}
         return null;
     }
@@ -9960,14 +9962,21 @@
             try { previous = localStorage.getItem(key) === '1'; localStorage.setItem(key, json.data ? '1' : '0'); } catch (_) {}
             if (json.data && !previous) cmuNoteEmit('Crack', '크랙에 새 알림이 있어요 · 눌러서 보기', () => location.assign('/notifications'));
         } else if (meta.kind === 'Attend') {
-            const status = meta.method === 'POST' ? 'ATTENDED' : json?.data?.attendanceStatus;
-            if (typeof status === 'string') { cmuNoteState().status = status; cmuNoteAttendRender(); }
+            // Ignore stale requests crossing midnight/account changes. Own checks are authoritative.
+            const st = cmuNoteState(), a = st.attend;
+            if (!cmuAttendEnabled() || meta.attendOwner !== a.owner || meta.attendDay !== a.day ||
+                a.day !== cmuAttendDay() || a.owner !== cmuAttendOwner() || st.busy || a.checking) return;
+            const status = meta.method === 'POST' && (json?.result === 'SUCCESS' || json?.success === true) ? 'ATTENDED' : json?.data?.attendanceStatus;
+            if (status === 'ATTENDED' || (status === 'NOT_ATTENDED' && !a.confirmed)) {
+                st.status = status; cmuNoteAttendRender();
+            }
         }
     }
     function cmuNoteAttendRender() {
         const st = cmuNoteState();
         let button = document.getElementById('cmu-attend');
-        if (!cmuNoteOn('Attend') || st.status !== 'NOT_ATTENDED') { button?.remove(); return; }
+        const success = st.attend.successUntil > Date.now();
+        if (!cmuAttendEnabled() || (st.status !== 'NOT_ATTENDED' && !success)) { button?.remove(); return; }
         if (!document.body) return;
         if (!document.getElementById('cmu-attend-attention-style')) {
             const style = document.createElement('style');
@@ -9991,45 +10000,178 @@
         }
         if (!button) {
             button = document.createElement('button'); button.id = 'cmu-attend'; button.type = 'button';
-            button.onclick = cmuNoteAttendNow;
+            button.onclick = () => { if (st.attend.successUntil > Date.now()) { st.attend.successUntil = 0; cmuNoteAttendRender(); } else cmuNoteAttendNow(); };
             document.body.appendChild(button);
         }
-        const label = st.busy ? '출석 처리 중…' : '오늘의 출석 보상이 기다려!';
-        const sub = st.busy ? '출석 상태를 확인하고 있어요' : '아직 출석 전 · 크래딧 챙기기';
-        if (button.dataset.attendLabel !== label) {
-            button.dataset.attendLabel = label;
+        const label = success ? '오늘의 출석 보상 받았어!' : st.busy ? '출석 처리 중…' : '오늘의 출석 보상이 기다려!';
+        const sub = success ? '자동 출석 완료 · 서버 확인됨' : st.busy ? '출석 상태를 확인하고 있어요' : st.attend.failed ? '자동 수령 미완료 · 직접 확인하고 받기' : '아직 출석 전 · 크래딧 챙기기';
+        if (button.dataset.attendLabel !== label + sub) {
+            button.dataset.attendLabel = label + sub;
             button.replaceChildren();
             const head = document.createElement('span'); head.className = 'cmu-attend-head';
-            const icon = document.createElement('span'); icon.className = 'cmu-attend-icon'; icon.textContent = st.busy ? '⏳' : '🎁';
+            const icon = document.createElement('span'); icon.className = 'cmu-attend-icon'; icon.textContent = success ? '🎁' : st.busy ? '⏳' : '🎁';
             const main = document.createElement('span'); main.className = 'cmu-attend-main';
             const title = document.createElement('span'); title.className = 'cmu-attend-title'; title.textContent = label;
             const detail = document.createElement('span'); detail.className = 'cmu-attend-sub'; detail.textContent = sub;
             const arrow = document.createElement('span'); arrow.className = 'cmu-attend-arrow'; arrow.textContent = '›'; arrow.setAttribute('aria-hidden', 'true');
             main.append(title, detail); head.append(icon, main, arrow);
-            const cta = document.createElement('span'); cta.className = 'cmu-attend-cta'; cta.textContent = st.busy ? '출석 확인 중…' : '출석하고 보상 받기';
+            const cta = document.createElement('span'); cta.className = 'cmu-attend-cta'; cta.textContent = success ? '출석 보상 수령 완료! · 닫기' : st.busy ? '출석 확인 중…' : '출석하고 보상 받기';
             button.append(head, cta);
         }
         if (button.disabled !== st.busy) button.disabled = st.busy;
     }
-    async function cmuNoteAttendNow() {
-        const st = cmuNoteState();
-        if (st.busy || !cmuNoteOn('Attend') || st.status !== 'NOT_ATTENDED') return;
-        st.busy = true; cmuNoteAttendRender();
+    // Attendance is scheduled once per KST day; no interval, no chat reload, no new observer.
+    const CMU_ATTEND_DAY = 86400000, CMU_ATTEND_KST = 9 * 3600000;
+    const CMU_ATTEND_URL = 'https://crack-api.wrtn.ai/crack-cash/attendance';
+    function cmuAttendDay(now = Date.now()) { return Math.floor((now + CMU_ATTEND_KST) / CMU_ATTEND_DAY); }
+    function cmuAttendMidnight(day) { return (day + 1) * CMU_ATTEND_DAY - CMU_ATTEND_KST; }
+    function cmuAttendOwner() {
+        if (!getCookie('access_token')) return '';
+        return getCookie('__w_id') || cclOwner();
+    }
+    function cmuAttendEnabled() { return cmuNoteOn('Attend') && settings.enabled !== false; }
+    function cmuAttendAutoOn() { return cmuAttendEnabled() && settings.notifyAttendAuto === true; }
+    function cmuAttendCurrent(ctx) {
+        const a = cmuNoteState().attend;
+        return cmuAttendEnabled() && a.epoch === ctx.epoch && a.owner === ctx.owner && a.day === ctx.day &&
+            cmuAttendOwner() === ctx.owner && cmuAttendDay() === ctx.day;
+    }
+    function cmuAttendContext(a) { return { epoch: a.epoch, owner: a.owner, day: a.day }; }
+    function cmuAttendAttemptKey(owner) { return 'cmu-attend-attempt-v1:' + encodeURIComponent(owner); }
+    function cmuAttendAttempted(ctx) {
+        try { return localStorage.getItem(cmuAttendAttemptKey(ctx.owner)) === String(ctx.day); }
+        catch (_) { return true; } // Automatic write is opt-in and fails closed without a durable marker.
+    }
+    function cmuAttendMarkAttempt(ctx) {
+        try {
+            const key = cmuAttendAttemptKey(ctx.owner);
+            localStorage.setItem(key, String(ctx.day));
+            return localStorage.getItem(key) === String(ctx.day);
+        } catch (_) { return false; }
+    }
+    async function cmuAttendRequest(method) {
         const ac = new AbortController(); CMU_RESOURCES.controllers.add(ac);
         const timer = setTimeout(() => ac.abort(), 15000);
         try {
-            const res = await fetch('https://crack-api.wrtn.ai/crack-cash/attendance', { method: 'POST', credentials: 'include', headers: apiHeaders(), signal: ac.signal });
-            const json = await res.json();
-            if (!res.ok) throw new Error('Attendance failed');
-            cmuAssertPayload(json);
-            st.status = 'ATTENDED';
-            cmuNoteEmit('Attend', '출석 완료');
-        } catch (_) {
-            if (cmuNoteOn('Attend')) {
-                try { cmuNoteResponse({ kind: 'Attend', method: 'GET' }, await apiGet('https://crack-api.wrtn.ai/crack-cash/attendance', { dedupe: false })); } catch (_) {}
-                cmuNoteEmit('Attend', st.status === 'ATTENDED' ? '오늘은 이미 출석했어요' : '출석을 완료하지 못했어요. 잠시 뒤 다시 확인해 주세요');
+            const res = await fetch(CMU_ATTEND_URL, { method, cache: 'no-store', credentials: 'include', headers: apiHeaders(), signal: ac.signal });
+            if (!res.ok) throw new Error('Attendance HTTP ' + res.status);
+            if (method === 'POST' && res.status === 204) return { result: 'SUCCESS' };
+            return cmuAssertPayload(await res.json());
+        } finally { clearTimeout(timer); CMU_RESOURCES.controllers.delete(ac); }
+    }
+    async function cmuAttendRead() {
+        const status = (await cmuAttendRequest('GET'))?.data?.attendanceStatus;
+        if (!['ATTENDED', 'NOT_ATTENDED'].includes(status)) throw new Error('Unknown attendance status');
+        return status;
+    }
+    function cmuAttendArm(a) {
+        if (!a.due || a.timer && a.armedAt === a.due) return;
+        clearTimeout(a.timer); a.armedAt = a.due;
+        a.timer = setTimeout(() => { a.timer = 0; a.armedAt = 0; cmuAttendSync(); }, Math.max(0, a.due - Date.now()));
+    }
+    function cmuAttendSync() {
+        const st = cmuNoteState(), a = st.attend;
+        const owner = cmuAttendEnabled() ? cmuAttendOwner() : '', day = cmuAttendDay(), auto = cmuAttendAutoOn();
+        if (!owner || a.owner !== owner || a.day !== day) {
+            if (a.owner || owner || a.day !== -1) {
+                clearTimeout(a.timer); clearTimeout(a.successTimer);
+                Object.assign(a, { owner, day: owner ? day : -1, epoch: a.epoch + 1, due: owner ? Date.now() : 0,
+                    timer: 0, armedAt: 0, checking: false, checks: 0, confirmed: false, failed: false, successUntil: 0, successTimer: 0 });
+                st.status = ''; st.pending.delete('Attend'); cmuNoteAttendRender();
             }
-        } finally { clearTimeout(timer); CMU_RESOURCES.controllers.delete(ac); st.busy = false; cmuNoteAttendRender(); }
+        }
+        if (!owner) { a.auto = false; return; }
+        if (auto && !a.auto && st.status !== 'ATTENDED') { a.checks = 0; a.due = Date.now(); }
+        a.auto = auto;
+        if (a.checking || st.busy) return;
+        if (a.due > Date.now()) { cmuAttendArm(a); return; }
+        // Hidden tabs do not start requests; focus/visibility/pageshow resumes the overdue check.
+        if (document.hidden) return;
+        clearTimeout(a.timer); a.timer = 0; a.armedAt = 0;
+        const ctx = cmuAttendContext(a); a.checking = true;
+        void cmuAttendCheck(ctx);
+    }
+    async function cmuAttendCheck(ctx) {
+        const st = cmuNoteState(), a = st.attend;
+        let retry = 0;
+        try {
+            const status = await cmuAttendRead();
+            if (!cmuAttendCurrent(ctx)) return;
+            st.status = a.confirmed ? 'ATTENDED' : status;
+            if (st.status === 'NOT_ATTENDED' && cmuAttendAutoOn() && !cmuAttendAttempted(ctx)) {
+                await cmuNoteAttendNow(true, ctx);
+            } else if (st.status === 'NOT_ATTENDED' && cmuAttendAutoOn()) {
+                a.failed = true; // Previous automatic attempt may have failed; leave manual button.
+            }
+            // If the server resets a little after midnight, confirm at most twice in the first 5 minutes.
+            const sinceMidnight = Date.now() - (cmuAttendMidnight(ctx.day) - CMU_ATTEND_DAY);
+            if (status === 'ATTENDED' && !a.confirmed && sinceMidnight < 300000 && a.checks < 2)
+                retry = [30000, 120000][a.checks];
+        } catch (_) {
+            if (cmuAttendCurrent(ctx)) {
+                retry = [15000, 60000, 180000][a.checks] || 0;
+                if (!retry) cmuNoteEmit('Attend', '출석 상태를 확인하지 못했어요 · 크랙 출석 메뉴에서 확인해 주세요');
+            }
+        } finally {
+            if (cmuAttendCurrent(ctx)) {
+                a.checking = false; a.checks++;
+                a.due = retry ? Math.min(Date.now() + retry, cmuAttendMidnight(ctx.day) + 300) : cmuAttendMidnight(ctx.day) + 300;
+                cmuNoteAttendRender(); cmuAttendArm(a);
+            } else if (shouldRun()) cmuAttendSync();
+        }
+    }
+    function cmuAttendSuccess(auto) {
+        const st = cmuNoteState(), a = st.attend;
+        st.status = 'ATTENDED'; a.confirmed = true; a.failed = false;
+        if (auto && !document.hidden) {
+            a.successUntil = Date.now() + 8000;
+            clearTimeout(a.successTimer);
+            a.successTimer = setTimeout(() => { a.successUntil = 0; cmuNoteAttendRender(); }, 8000);
+        } else cmuNoteEmit('Attend', auto ? '🎁 오늘의 출석 보상 자동 수령 완료!' : '출석 완료');
+    }
+    async function cmuNoteAttendNow(auto = false, ctx = null) {
+        const st = cmuNoteState(), a = st.attend;
+        auto = auto === true;
+        if (!ctx) ctx = cmuAttendContext(a);
+        if (st.busy || !cmuAttendCurrent(ctx) || st.status !== 'NOT_ATTENDED' || (auto && (!cmuAttendAutoOn() || document.hidden))) return;
+        st.busy = true; cmuNoteAttendRender();
+        let posted = false;
+        const run = async () => {
+            if (!cmuAttendCurrent(ctx) || (auto && (!cmuAttendAutoOn() || document.hidden))) return;
+            // Under the cross-tab lock, read current server status again before any mutation.
+            const status = await cmuAttendRead();
+            if (!cmuAttendCurrent(ctx)) return;
+            st.status = status;
+            if (status === 'ATTENDED') { a.confirmed = true; a.failed = false; return; }
+            if (auto && (!cmuAttendAutoOn() || document.hidden || cmuAttendAttempted(ctx))) { a.failed = true; return; }
+            const marked = cmuAttendMarkAttempt(ctx);
+            if (auto && !marked) { a.failed = true; return; }
+            posted = true;
+            try { await cmuAttendRequest('POST'); } catch (_) { /* Lost response: verify instead of repeating POST. */ }
+            if (!cmuAttendCurrent(ctx)) return;
+            const verified = await cmuAttendRead();
+            if (!cmuAttendCurrent(ctx)) return;
+            st.status = verified;
+            if (verified === 'ATTENDED') cmuAttendSuccess(auto);
+            else { a.failed = true; cmuNoteEmit('Attend', '출석을 완료하지 못했어요 · 직접 다시 확인해 주세요'); }
+        };
+        try {
+            const locks = navigator.locks;
+            if (locks?.request) {
+                // Lock queues across same-origin tabs; each contender re-checks after acquiring it.
+                await locks.request('cmu-attendance-v1', { mode: 'exclusive' }, run);
+            } else if (!auto) await run();
+            else { a.failed = true; } // No safe cross-tab lock: leave the original manual button.
+        } catch (_) {
+            if (cmuAttendCurrent(ctx)) {
+                a.failed = true;
+                if (posted) st.status = 'NOT_ATTENDED'; // Unknown outcome: manual button checks GET before sending again.
+                cmuNoteEmit('Attend', '출석 결과를 확인하지 못했어요 · 직접 다시 확인해 주세요');
+            }
+        } finally {
+            st.busy = false;
+            if (shouldRun()) { cmuNoteAttendRender(); cmuAttendSync(); }
+        }
     }
     function cmuNoteUnsubscribe() {
         const st = cmuNoteState();
@@ -10044,11 +10186,12 @@
         }
         if (!cmuNoteOn('Done')) { st.pending.delete('Done'); cmuNoteTitle(false); }
         if (!cmuNoteOn('Summary')) st.pending.delete('Summary');
+        cmuAttendSync();
         cmuNoteAttendRender();
         if ((!cmuNoteOn('Sound') || !cmuNoteOn('Done')) && st.audio) { st.audio.close().catch(() => {}); st.audio = null; }
         if (!shouldRun()) { cmuNoteUnsubscribe(); st.pending.clear(); st.box?.remove(); return; }
         // 페이지당 각 한 번. 로그아웃·백그라운드에서는 요청을 시작하지 않는다.
-        if (!document.hidden && getCookie('access_token')) for (const [kind, path] of [['Crack', '/crack-api/alarm/check'], ['Attend', '/crack-cash/attendance']]) {
+        if (!document.hidden && getCookie('access_token')) for (const [kind, path] of [['Crack', '/crack-api/alarm/check']]) {
             if (!cmuNoteOn(kind) || st.asked.has(kind)) continue;
             st.asked.add(kind);
             apiGet('https://crack-api.wrtn.ai' + path).then(json => cmuNoteResponse({ kind, method: 'GET' }, json)).catch(() => {});
@@ -10085,12 +10228,14 @@
         `)}<div class="sec">그 밖의 알림</div>${qCard(`
           ${qSwitch('notifySummary', '요약 메모리 업데이트', '새 요약이 생성됐을 때')}
           ${qSwitch('notifyCrack', '크랙 새 알림', '새 알림이 생기면 표시 · 눌러서 보기')}
-          ${qSwitch('notifyAttend', '출석 버튼', '안 했을 때만 표시 · 누르면 바로 출석')}
+          ${qSwitch('notifyAttend', '출석 알림', '한국 시간 자정에 갱신 · 안 했을 때 보라색 버튼 표시')}
+          ${qSwitch('notifyAttendAuto', '출석 보상 자동 수령', '켬: 자정 또는 복귀 시 자동 수령 · 실패 시 수동 버튼', { dep: 'notifyAttend', forceOffWhenDisabled: true })}
           ${qSwitch('notifySettings', '설정을 바꿨을 때', '바꾼 항목과 켬·끔 표시')}
         `)}<div style="padding:12px;font-size:12px;opacity:.7">앱 알림처럼 화면이 꺼진 동안의 수신을 보장하지 않아요.</div>`);
     }
     function cmuNoteDispose() {
         const st = cmuNoteState(); cmuNoteUnsubscribe();
+        clearTimeout(st.attend.timer); clearTimeout(st.attend.successTimer); st.attend.epoch++;
         for (const el of st.box?.children || []) clearTimeout(el._noteTimer);
         st.box?.remove(); document.getElementById('cmu-attend')?.remove();
         st.pending.clear(); st.audio?.close().catch(() => {}); cmuNoteTitle(false);
@@ -20210,6 +20355,13 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     cacBindStorageListener();
     cmuListen(window, 'focus', cmuNoteBack);
     cmuListen(document, 'visibilitychange', cmuNoteBack);
+    cmuListen(window, 'pageshow', cmuNoteBack);
+    cmuListen(window, 'storage', e => {
+        if (e.key !== LS.settings && e.key !== null) return;
+        const saved = loadSettings();
+        settings.notifyAttend = saved.notifyAttend; settings.notifyAttendAuto = saved.notifyAttendAuto;
+        cmuAttendSync(); cmuNoteAttendRender();
+    });
     cmuListen(document, 'pointerdown', () => cmuNoteAudio(false), { passive: true });
     CMU_RESOURCES.cleanups.push(cmuNoteDispose);
     CMU_RESOURCES.cleanups.push(cclDispose);
