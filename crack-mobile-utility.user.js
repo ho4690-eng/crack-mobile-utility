@@ -1,14 +1,18 @@
 // ==UserScript==
 // @name         📱 Crack Mobile Utility (모바일 유틸 합본)
 // @namespace    crack-mobile-utility
-// @version      4.12.1
-// @description  4.12.1: KST 자정 출석 재조회·선택형 자동 수령·복귀 확인·중복 방지·수동 대체. 4.12.0: 프로필 매니저 통합(키워드 검색·보관함·메모, 독립 ON/OFF, 공용 DOM 감시 재사용, 캐릭터 채팅 경로 지원). 4.11.4: 채팅목록 최근 대화순 정렬, 카드 전체 색 배경·테두리, 답변 완료 시 최근 대화 시각 반영. 4.11.2: 다른 버튼을 가리던 채팅목록 플로팅 버튼 제거, 톱니바퀴 설정 → 채팅 목록에서만 열기. 4.11.1: 답변 완성 때 자동 스크롤 막기(PC 상태 제어 방식), 전송·맨 아래 버튼 잠시 허용, 방 이동/해제 시 원복. 4.11.0: 모바일 채팅 한눈에 보기·검색·색·보관함 이동/정리·갈래 기록/지도, 40개씩 표시·보관함 지연 조회·닫을 때 읽기 중단. 4.10.0: 모바일 알림 탭(답변 완성·소리·요약 업데이트·크랙 새 알림·출석·설정 변경), 기존 통신 감시 재사용·추가 폴링 없음. 4.9.3: 크랙 모델 정보에 아르곤이 누락돼도 라디오존데 설정·조회 목록에 G4A 유지. 4.9.2: 라디오존데 아르곤(G4A) 추가, 최신 statistics 모델 목록 조회, 알려진 모델의 과거 실패 캐시 우선순위 수정. 4.9.1: 소설/채팅 전환을 새로고침 없이 바로(PC 합본과 같은 방식, 저장 실패 때는 되돌림), 로그 캡처 글 폭 넓힘(설정 '글 폭' 좁게·보통·넓게, 기본 480), 문단 앞 −·이름표 옆 × 로 빼고 + 로 되살리기, 미리보기·결과 화면이 상하좌우로 밀리거나 확대되던 것 잠금. 4.9.0: 로그 캡처 새로 짬 — 마지막 턴·최근 3턴·범위·유저 제외로 고르기, 미리보기가 곧 결과(문단·이름표 눌러 빼기·되돌리기·쪽 나뉨 점선), 나눠서(1080px 여러 장) 또는 한 장(아이폰 한도보다 길면 토막으로 그려 PNG 하나로 이어 붙임), 아이폰은 공유 창으로 사진 앱에 바로 저장, PNG·WebP, 테마 5개 다듬음(성좌 새 장식·스펙시트 여백), 외부 라이브러리 없이 직접 그림, 카메라 아이콘 새로. 4.8.0: 긴 방 가볍게 — 오래된 대화 숨기기(남길 최근 대화 턴 수)·화면 밖 메시지 그리기 생략(PC 합본에서 옮김, 접기·펼치기는 손을 떼고 멈췄을 때만·보던 자리 유지). 4.7.0: 라존데를 크랙 모델과 겹치는 모델만·크랙 순서·크랙 아이콘으로(양쪽 새 모델 자동), 울트라챗 등 새 모델 아이콘 '?'·모델 숨기기 창 중복 수정, 보낸 뒤·탭 다녀온 뒤 테마 풀림 수정, 미니사이드바 모델 그림 크기, 모델 버튼 자리 계정별(입력창 오른쪽·왼쪽·방 위쪽 바) 대응, 라존데 요청 줄이기(묶음 20개). 4.6.3: 미니사이드바 모델 버튼에 지금 모델 이미지 표시. 4.6.2: 10/13 크랙 개편 대응(모델 버튼이 전송 버튼 옆으로 이동 — 미니사이드바 모델 버튼을 켜면 원래 버튼은 숨김, 로어 버튼 자리), 라디오존데를 한 번에 받기(모델마다 따로 묻지 않음). 4.6.1: 최신 메시지 기준 초안 전송 확인, 완료·삭제 배지 부분 갱신, 대시보드 중복 DOM 교체 감소. 4.6.0: 9/30 크랙 개편 대응(분기 방 배지·전송 감지·초안 정리·캐릭터 채팅·유저노트 길게 눌러 선택), 긴 방·홈·방 이동 반복 작업과 메모리 누수 최적화, 라디오존데 복구(CDN 직접 조회·신규 모델 자동 추가·GM.xmlHttpRequest 호환)와 줄 간격 고정, 미니사이드바 문체 변경, 정보바 숫자 애니메이션, 전체화면·입력창 펼치기 SVG 아이콘. 허브 SVG 복원, 모델 맨 왼쪽 배치 및 전환 버튼 간격 수정. 미니사이드바 다크/라이트·소설/채팅 전환. 코드블록 자동 줄바꿈, 라이트 테마 코드·보조 글자 대비 수정, 테마 판별 통일, DOM·캐시·라디오존데 반복 처리 최적화. 모바일용 합본: 입력창 설정·초안 자동 저장·입력 글자수 카운터·우측 상단 펼치기 버튼, 상단바 접기, 빈 전송 방지, 엔딩 버튼 숨김, 와이드뷰, 글씨/이미지 크기, 썸네일 움짤 정지, 라디오존데 인라인, 대시보드 원본식 정보바/미니사이드바(게임 HUD·모바일 삽화·Wish RP Manager 바로가기 포함), 글자수·시간 배지·답변별 모델·실측 크래커, 메시지 길게 누르기 메뉴, 로그 캡처, 외부 테마 자동 공존
+// @version      4.12.12
+// @description  4.12.12: 사이트/방 상단바 수동 분리 · 제한된 탐색 · 여백 터치/스크롤 구분 · 방 이동 및 해제 원복. 4.12.11: 4.12.1 원본 집계 복귀 · GM 장부/출석 호환 유지 · 수동 선택 정리 · 자동 복구 및 진단 제거. 4.12.1: KST 자정 출석 재조회·선택형 자동 수령·복귀 확인·중복 방지·수동 대체. 4.12.0: 프로필 매니저 통합(키워드 검색·보관함·메모, 독립 ON/OFF, 공용 DOM 감시 재사용, 캐릭터 채팅 경로 지원). 4.11.4: 채팅목록 최근 대화순 정렬, 카드 전체 색 배경·테두리, 답변 완료 시 최근 대화 시각 반영. 4.11.2: 다른 버튼을 가리던 채팅목록 플로팅 버튼 제거, 톱니바퀴 설정 → 채팅 목록에서만 열기. 4.11.1: 답변 완성 때 자동 스크롤 막기(PC 상태 제어 방식), 전송·맨 아래 버튼 잠시 허용, 방 이동/해제 시 원복. 4.11.0: 모바일 채팅 한눈에 보기·검색·색·보관함 이동/정리·갈래 기록/지도, 40개씩 표시·보관함 지연 조회·닫을 때 읽기 중단. 4.10.0: 모바일 알림 탭(답변 완성·소리·요약 업데이트·크랙 새 알림·출석·설정 변경), 기존 통신 감시 재사용·추가 폴링 없음. 4.9.3: 크랙 모델 정보에 아르곤이 누락돼도 라디오존데 설정·조회 목록에 G4A 유지. 4.9.2: 라디오존데 아르곤(G4A) 추가, 최신 statistics 모델 목록 조회, 알려진 모델의 과거 실패 캐시 우선순위 수정. 4.9.1: 소설/채팅 전환을 새로고침 없이 바로(PC 합본과 같은 방식, 저장 실패 때는 되돌림), 로그 캡처 글 폭 넓힘(설정 '글 폭' 좁게·보통·넓게, 기본 480), 문단 앞 −·이름표 옆 × 로 빼고 + 로 되살리기, 미리보기·결과 화면이 상하좌우로 밀리거나 확대되던 것 잠금. 4.9.0: 로그 캡처 새로 짬 — 마지막 턴·최근 3턴·범위·유저 제외로 고르기, 미리보기가 곧 결과(문단·이름표 눌러 빼기·되돌리기·쪽 나뉨 점선), 나눠서(1080px 여러 장) 또는 한 장(아이폰 한도보다 길면 토막으로 그려 PNG 하나로 이어 붙임), 아이폰은 공유 창으로 사진 앱에 바로 저장, PNG·WebP, 테마 5개 다듬음(성좌 새 장식·스펙시트 여백), 외부 라이브러리 없이 직접 그림, 카메라 아이콘 새로. 4.8.0: 긴 방 가볍게 — 오래된 대화 숨기기(남길 최근 대화 턴 수)·화면 밖 메시지 그리기 생략(PC 합본에서 옮김, 접기·펼치기는 손을 떼고 멈췄을 때만·보던 자리 유지). 4.7.0: 라존데를 크랙 모델과 겹치는 모델만·크랙 순서·크랙 아이콘으로(양쪽 새 모델 자동), 울트라챗 등 새 모델 아이콘 '?'·모델 숨기기 창 중복 수정, 보낸 뒤·탭 다녀온 뒤 테마 풀림 수정, 미니사이드바 모델 그림 크기, 모델 버튼 자리 계정별(입력창 오른쪽·왼쪽·방 위쪽 바) 대응, 라존데 요청 줄이기(묶음 20개). 4.6.3: 미니사이드바 모델 버튼에 지금 모델 이미지 표시. 4.6.2: 10/13 크랙 개편 대응(모델 버튼이 전송 버튼 옆으로 이동 — 미니사이드바 모델 버튼을 켜면 원래 버튼은 숨김, 로어 버튼 자리), 라디오존데를 한 번에 받기(모델마다 따로 묻지 않음). 4.6.1: 최신 메시지 기준 초안 전송 확인, 완료·삭제 배지 부분 갱신, 대시보드 중복 DOM 교체 감소. 4.6.0: 9/30 크랙 개편 대응(분기 방 배지·전송 감지·초안 정리·캐릭터 채팅·유저노트 길게 눌러 선택), 긴 방·홈·방 이동 반복 작업과 메모리 누수 최적화, 라디오존데 복구(CDN 직접 조회·신규 모델 자동 추가·GM.xmlHttpRequest 호환)와 줄 간격 고정, 미니사이드바 문체 변경, 정보바 숫자 애니메이션, 전체화면·입력창 펼치기 SVG 아이콘. 허브 SVG 복원, 모델 맨 왼쪽 배치 및 전환 버튼 간격 수정. 미니사이드바 다크/라이트·소설/채팅 전환. 코드블록 자동 줄바꿈, 라이트 테마 코드·보조 글자 대비 수정, 테마 판별 통일, DOM·캐시·라디오존데 반복 처리 최적화. 모바일용 합본: 입력창 설정·초안 자동 저장·입력 글자수 카운터·우측 상단 펼치기 버튼, 상단바 접기, 빈 전송 방지, 엔딩 버튼 숨김, 와이드뷰, 글씨/이미지 크기, 썸네일 움짤 정지, 라디오존데 인라인, 대시보드 원본식 정보바/미니사이드바(게임 HUD·모바일 삽화·Wish RP Manager 바로가기 포함), 글자수·시간 배지·답변별 모델·실측 크래커, 메시지 길게 누르기 메뉴, 로그 캡처, 외부 테마 자동 공존
 // @author       Assistant
 // @downloadURL  (local experimental build)
 // @updateURL    (local experimental build)
 // @match        *://crack.wrtn.ai/*
 // @run-at       document-idle
 // @grant        GM_addStyle
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_listValues
+// @grant        GM_deleteValue
 // @grant        GM_xmlhttpRequest
 // @grant        GM.xmlHttpRequest
 // @grant        unsafeWindow
@@ -37,7 +41,7 @@
 
 (() => {
     'use strict';
-    const VERSION = '4.12.1';
+    const VERSION = '4.12.12';
     const CMU_RUNTIME_ATTR = 'data-cmu-runtime-version';
     const CMU_RUNTIME_KEY = '__CRACK_MOBILE_UTILITY_RUNTIME__';
     const runtimeRoot = document.documentElement;
@@ -360,6 +364,11 @@
     };
     let routeKey = location.href;
     let headerHideTimer = 0;
+    // 4.12.12: header-only state; no polling or new DOM observer.
+    const CMU_HEADER = { site: null, room: null, path: '', lastScan: -Infinity, press: null, roomTimer: 0, gaps: new Set() };
+    const CMU_HEADER_SITE = '#wrtn-custom-global-header,[data-crack-ui-header="1"],[data-testid="global-header"],div[height="56"][width="100%"]';
+    const CMU_HEADER_ROOM = '[class~="group/header"],[data-testid*="room-header"],[data-testid*="chat-header"],[data-testid*="roomHeader"],[data-testid*="chatHeader"],div.h-12.justify-between.bg-bg_screen,div.h-12.justify-between.border-b';
+    const CMU_HEADER_EXCLUDE = 'aside,[role="dialog"],[role="alertdialog"],[aria-modal="true"],[role="menu"],[role="listbox"],[data-radix-popper-content-wrapper],[data-message-group-id],.wrtn-markdown,.markdown-body,.prose,form,[contenteditable="true"],[id^="cmu-"],[id^="chud-"],[id^="igx-"],#rpcm-overlay,#csp-v35-root,#cawf-panel';
     const CMU_HEADER_SHELL = {
         element: null,
         paddingTop: '',
@@ -1165,116 +1174,59 @@
       top: 0;
       left: 0;
       right: 0;
-      height: 16px;
-      z-index: 2147482997;
+      height: 30px;
+      z-index: 2147483000;
       pointer-events: none;
       background: transparent;
     }
 
-    html.cmu-enabled.cmu-auto-hide #${ID.topZone} {
-      pointer-events: auto;
-    }
-
     #${ID.topHandle} { display: none; }
-
-    @media (max-width: 767px), (hover: none), (pointer: coarse) {
-      #${ID.topZone} {
-        height: 30px;
-        pointer-events: none !important;
-      }
-
-      html.cmu-enabled.cmu-auto-hide #${ID.topZone} {
-        pointer-events: none !important;
-      }
-
-      html.cmu-enabled.cmu-auto-hide #${ID.topHandle} {
-        display: block;
-        position: absolute;
-        top: max(4px, env(safe-area-inset-top));
-        left: 50%;
-        width: 52px;
-        height: 18px;
-        transform: translateX(-50%);
-        pointer-events: auto !important;
-        z-index: 2147483000;
-        touch-action: none;
-        -webkit-tap-highlight-color: transparent;
-      }
-
-      html.cmu-enabled.cmu-auto-hide #${ID.topHandle}::after {
-        content: "";
-        position: absolute;
-        top: 7px;
-        left: 50%;
-        width: 36px;
-        height: 4px;
-        border-radius: 999px;
-        background: rgba(255, 255, 255, .28);
-        box-shadow: 0 1px 6px rgba(0, 0, 0, .22);
-        transform: translateX(-50%);
-      }
-
-      html.cmu-enabled.cmu-auto-hide.cmu-header-reveal #${ID.topHandle},
-      html.cmu-enabled.cmu-panel-open #${ID.topHandle} {
-        pointer-events: none !important;
-      }
-
-      html.cmu-enabled.cmu-auto-hide.cmu-header-reveal #${ID.topHandle}::after,
-      html.cmu-enabled.cmu-panel-open #${ID.topHandle}::after {
-        opacity: 0;
-      }
+    html.cmu-enabled.cmu-auto-hide.cmu-site-header-ready #${ID.topHandle} {
+      display: block; position: absolute; top: max(4px, env(safe-area-inset-top));
+      left: 50%; width: 52px; height: 18px; transform: translateX(-50%);
+      pointer-events: auto; z-index: 2147483000; cursor: pointer;
+      touch-action: manipulation; user-select: none; -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
     }
-
-    html.cmu-enabled.cmu-auto-hide [data-cmu-global-header="1"] {
-      position: fixed !important;
-      top: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      width: 100% !important;
-      z-index: 2147482998 !important;
-      transform: translateY(-112%) !important;
-      transition: transform 180ms cubic-bezier(.2,.8,.2,1), box-shadow 180ms ease !important;
-      will-change: transform !important;
+    html.cmu-enabled.cmu-auto-hide #${ID.topHandle}::after {
+      content: ""; position: absolute; top: 7px; left: 50%; width: 36px; height: 4px;
+      border-radius: 999px; background: rgba(150,150,160,.55); transform: translateX(-50%);
     }
-
-    /* 글로벌 56px 헤더의 실제 레이아웃 예약 공간.
-       헤더 자체만 fixed/transform 하면 부모의 pt-[56px]가 남으므로 정확한 부모만 접는다. */
-    html.cmu-enabled.cmu-auto-hide [data-cmu-global-header-shell="1"] {
-      padding-top: 0 !important;
+    html.cmu-header-reveal #${ID.topHandle}, html.cmu-panel-open #${ID.topHandle},
+    html.cmu-swipe-modal-shield #${ID.topHandle},
+    html:has([role="dialog"][data-state="open"]) #${ID.topHandle},
+    html:has([aria-modal="true"][data-state="open"]) #${ID.topHandle} {
+      visibility: hidden !important; pointer-events: none !important;
     }
-
-    html.cmu-enabled.cmu-auto-hide.cmu-header-reveal [data-cmu-global-header="1"],
-    html.cmu-enabled.cmu-panel-open [data-cmu-global-header="1"] {
-      transform: translateY(0) !important;
-      box-shadow: 0 12px 34px rgba(0,0,0,.24) !important;
+    html.cmu-enabled.cmu-auto-hide [data-cmu-nav-kind] {
+      position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important;
+      width: 100% !important; z-index: 2147482998 !important;
+      box-sizing: border-box !important; transform: translateY(-120%) !important;
+      display: var(--cmu-nav-display, flex) !important;
+      min-height: var(--cmu-nav-min-height, 0px) !important;
+      translate: none !important; visibility: hidden !important; pointer-events: none !important;
+      animation: none !important; transition: transform 160ms ease !important;
     }
-
-    html.cmu-enabled.cmu-auto-hide body {
-      padding-top: 0 !important;
-      margin-top: 0 !important;
+    html.cmu-enabled.cmu-auto-hide [data-cmu-nav-kind="site"] { z-index: 2147482999 !important; }
+    html.cmu-enabled.cmu-auto-hide.cmu-header-reveal [data-cmu-nav-kind="site"],
+    html.cmu-enabled.cmu-auto-hide.cmu-room-reveal [data-cmu-nav-kind="room"] {
+      transform: translateY(0) !important; visibility: visible !important;
+      opacity: 1 !important; pointer-events: auto !important;
+      box-shadow: 0 8px 24px rgba(0,0,0,.24) !important;
     }
-
-    html.cmu-enabled.cmu-auto-hide body div[height="100dvh"],
-    html.cmu-enabled.cmu-auto-hide body div[height="100%"] {
-      padding-top: 0 !important;
-      margin-top: 0 !important;
+    html.cmu-enabled.cmu-auto-hide.cmu-header-reveal.cmu-room-reveal [data-cmu-nav-kind="room"] {
+      top: var(--cmu-room-offset, 0px) !important;
     }
-
-    html.cmu-enabled.cmu-auto-hide body [class*="pt-[56px]"],
-    html.cmu-enabled.cmu-auto-hide body [class*="pt-[88px]"],
-    html.cmu-enabled.cmu-auto-hide body [class*="pt-[120px]"],
-    html.cmu-enabled.cmu-auto-hide body [class*="md:pt-[56px]"],
-    html.cmu-enabled.cmu-auto-hide body [class*="h-[100dvh]"][class*="pt-[56px]"],
-    html.cmu-enabled.cmu-auto-hide body [class*="min-h-[100dvh]"][class*="pt-[56px]"],
-    html.cmu-enabled.cmu-auto-hide body [class*="h-[100dvh]"][class*="pt-[120px]"],
-    html.cmu-enabled.cmu-auto-hide body [class*="min-h-[100dvh]"][class*="pt-[120px]"],
-    html.cmu-enabled.cmu-auto-hide body .pt-\[88px\] {
-      padding-top: 0 !important;
+    html.cmu-enabled.cmu-auto-hide [data-cmu-global-header-shell="1"],
+    html.cmu-enabled.cmu-auto-hide [data-cmu-header-gap="viewport"]:is(.pt-12,[class~="pt-[48px]"],[class~="pt-[56px]"]) { padding-top: 0 !important; }
+    html.cmu-enabled.cmu-auto-hide [data-cmu-header-gap="host"],
+    html.cmu-enabled.cmu-auto-hide [data-cmu-header-gap="slot"] {
+      height: 0 !important; min-height: 0 !important; max-height: 0 !important;
+      flex-basis: 0 !important; margin-block: 0 !important; padding-block: 0 !important;
+      overflow: visible !important; transition: none !important;
     }
-
-    html.cmu-enabled.cmu-auto-hide body [class*="bg-bg_screen"][class*="h-[100dvh]"],
-    html.cmu-enabled.cmu-auto-hide body [class*="bg-bg_screen"][class*="min-h-[100dvh]"] {
-      padding-top: 0 !important;
+    html.cmu-enabled.cmu-auto-hide [data-cmu-header-gap="host"] {
+      transform: none !important; translate: none !important;
     }
 
     html.cmu-enabled.cmu-auto-hide.cmu-phone-viewport [data-radix-popper-content-wrapper] [role="dialog"][data-state="open"].md\:hidden:has([role="tablist"]),
@@ -1282,10 +1234,6 @@
     html.cmu-enabled.cmu-auto-hide.cmu-phone-viewport [data-radix-popper-content-wrapper] [role="dialog"][data-state="open"].md\:hidden:has([data-virtuoso-scroller="true"]) {
       height: 100dvh !important;
       max-height: 100dvh !important;
-    }
-
-    html.cmu-enabled.cmu-auto-hide body .css-swctim {
-      flex-grow: 1 !important;
     }
 
     html.cmu-enabled.cmu-hide-ending button[aria-label="엔딩 힌트"],
@@ -3344,9 +3292,9 @@
         const userNoteOpen = syncCmuUserNoteDialogState();
         const layoutActive = active && !userNoteOpen;
         html.classList.toggle('cmu-enabled', layoutActive);
-        html.classList.toggle('cmu-auto-hide', layoutActive && settings.autoHideHeader && isEpisodePath());
+        html.classList.toggle('cmu-auto-hide', layoutActive && settings.enabled !== false && settings.autoHideHeader && cmuHeaderPath());
         if (!html.classList.contains('cmu-auto-hide'))
-            restoreGlobalHeaderShellLayout();
+            cmuReleaseHeaders();
         html.classList.toggle('cmu-hide-ending', active && settings.hideEndingHint);
         html.classList.toggle('cmu-wide', layoutActive && settings.wideView);
         const cmuTheme = detectCmuTheme();
@@ -3808,7 +3756,7 @@
             dialog.querySelector('[data-virtuoso-scroller="true"]'));
     }
     function forceMobileChatListPopoverLayout() {
-        const shouldFix = shouldRun() && settings.autoHideHeader && isEpisodePath() && isMobileLike();
+        const shouldFix = shouldRun() && settings.enabled !== false && settings.autoHideHeader && cmuHeaderPath() && isMobileLike();
         const dialogs = Array.from(document.querySelectorAll('[data-radix-popper-content-wrapper] [role="dialog"][data-state="open"]'))
             .filter(isMobileChatListPopover);
         for (const dialog of dialogs) {
@@ -3931,6 +3879,7 @@
                 'cmu-wide',
                 'cmu-theme-active',
                 'cmu-header-reveal',
+                'cmu-room-reveal',
                 'cmu-message-actions-enabled',
                 'cmu-left-menu-enabled',
                 'cmu-right-menu-enabled',
@@ -3941,6 +3890,7 @@
             );
             if (!detectCmuExternalThemeProvider())
                 html.classList.remove('sgb-bg-room', 'sgb-bg-active', 'sgb-bg-image-active');
+            cmuReleaseHeaders();
             // 예약된 채팅창 초안 복구도 무효화한다.
             CMU_DRAFT.restoreToken += 1;
             cmuMessageActionsClearGesture();
@@ -9249,7 +9199,7 @@
         return qPage('ui', `
       <div class="sec">화면</div>
       ${qCard(`
-        ${qSwitch('autoHideHeader', '상단바 접기', '에피소드 페이지에서만 작동')}
+        ${qSwitch('autoHideHeader', '상단바 접기', '손잡이: 사이트 메뉴 · 채팅 여백: 방 메뉴 · 스크롤 시 열지 않음')}
         ${qSwitch('wideView', '와이드뷰', '모바일 채팅 폭을 넓게 사용')}
         ${qSwitch('hideStatBar', '스텟창 숨기기', '모바일에서만 순정 스텟바를 숨김')}
         ${renderFullscreenRow()}
@@ -9352,6 +9302,11 @@
         ${qSwitch('dashboard', '정보바 표시', '턴수 · 누적 사용 · 잔여 · 차감', { group: 'g-info' })}
         ${qChipWrap('g-info', renderDashboardPartRows(), !!settings.dashboard)}
         ${qSwitch('dashboardNumberAnimation', '숫자 변화 애니메이션', '값이 바뀔 때만 잠깐 올라가는 효과 · 기기의 동작 줄이기 설정을 따름', { dep: 'dashboard' })}
+        <div class="subrow"><div class="lbl">구형 장부 이전·정리<div class="note">기존 전용 장부는 유지하고 공용 원본만 검증 후 정리</div></div><button type="button" class="chip" data-action="q-cost-legacy-clean">이전·정리</button></div>
+        <div class="subrow"><div class="lbl">오래된 캐시 정리<div class="note">현재 방 제외 · 7일 지난 통계 및 5분 지난 정보바 캐시</div></div><button type="button" class="chip" data-action="q-cost-cache-clean">정리</button></div>
+        <div class="subrow"><div class="lbl">만료된 거래·삭제 기록<div class="note">거래 14일, 삭제 7일 · 누적·답변별 장부 유지</div></div><button type="button" class="chip" data-action="q-cost-expired-clean">정리</button></div>
+        <div class="subrow"><div class="lbl">선택 방 답변별 사용량 지우기<div class="note">사용하지 않는 방 ID 직접 지정 · 누적 사용량은 유지 · 기존 답변별 숫자는 사라짐</div></div><button type="button" class="chip" data-action="q-cost-room-clean">방 지정</button></div>
+        <div class="subrow"><div class="note" data-cmu-legacy-ledger-status role="status">수동 실행 · 다른 크랙 탭을 닫고 생성 종료 후 실행</div></div>
       `)}
       ${sideSection}
     `);
@@ -9530,6 +9485,10 @@
                 copyTextToClipboard(value).then(ok => showToast(ok ? 'API 키 복사됨' : '복사 실패'));
                 return true;
             }
+            if (action === 'q-cost-legacy-clean') { void cmuLegacyLedgerMaintenance(); return true; }
+            if (action === 'q-cost-cache-clean') { void cmuSelectiveClean('cache'); return true; }
+            if (action === 'q-cost-expired-clean') { void cmuSelectiveClean('expired'); return true; }
+            if (action === 'q-cost-room-clean') { void cmuSelectiveClean('room'); return true; }
             if (action === 'q-chatlist-open') { cclOpen(); return true; }
             if (action === 'q-gpt-open') { toggleSettingsPanel(false); advisorOpen(); return true; }
             if (action === 'q-tab') {
@@ -10038,15 +9997,30 @@
     }
     function cmuAttendContext(a) { return { epoch: a.epoch, owner: a.owner, day: a.day }; }
     function cmuAttendAttemptKey(owner) { return 'cmu-attend-attempt-v1:' + encodeURIComponent(owner); }
+    function cmuAttendGMAvailable() { return typeof GM_getValue === 'function' && typeof GM_setValue === 'function'; }
     function cmuAttendAttempted(ctx) {
-        try { return localStorage.getItem(cmuAttendAttemptKey(ctx.owner)) === String(ctx.day); }
-        catch (_) { return true; } // Automatic write is opt-in and fails closed without a durable marker.
+        try {
+            const key = cmuAttendAttemptKey(ctx.owner), day = String(ctx.day);
+            if (cmuAttendGMAvailable()) {
+                const saved = GM_getValue(key, null);
+                if (saved === day) return true;
+                if (saved !== null && (typeof saved !== 'string' || !/^\d+$/.test(saved))) return true;
+                // Honor an existing same-day legacy attempt (including an uncertain POST).
+                // Read-only access does not require free localStorage space.
+                try { return localStorage.getItem(key) === day; } catch (_) { return true; }
+            }
+            return localStorage.getItem(key) === day;
+        } catch (_) { return true; } // Fail closed if no trustworthy marker can be read.
     }
     function cmuAttendMarkAttempt(ctx) {
         try {
-            const key = cmuAttendAttemptKey(ctx.owner);
-            localStorage.setItem(key, String(ctx.day));
-            return localStorage.getItem(key) === String(ctx.day);
+            const key = cmuAttendAttemptKey(ctx.owner), day = String(ctx.day);
+            if (cmuAttendGMAvailable()) {
+                GM_setValue(key, day);
+                return GM_getValue(key, null) === day;
+            }
+            localStorage.setItem(key, day);
+            return localStorage.getItem(key) === day;
         } catch (_) { return false; }
     }
     async function cmuAttendRequest(method) {
@@ -10702,151 +10676,260 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         clearTimeout(showToast._timer);
         showToast._timer = setTimeout(() => toast.classList.remove('show'), 1400);
     }
+    function cmuHeaderPath(path = location.pathname) {
+        return /^(?:\/stories\/[^/]+\/episodes\/[^/?#]+|\/episodes\/[^/?#]+|\/characters\/[^/]+\/chats\/[^/?#]+|\/chats?\/[^/?#]+|\/u\/[^/]+\/c\/[^/?#]+)(?:[/?#]|$)/i.test(path);
+    }
+    function cmuHeaderEnabled() {
+        return shouldRun() && settings.enabled !== false && settings.autoHideHeader && cmuHeaderPath() &&
+            document.documentElement.classList.contains('cmu-auto-hide');
+    }
+    function cmuHeaderRow(el, site, explicit = false) {
+        if (!(el instanceof HTMLElement) || !el.isConnected || el.closest(CMU_HEADER_EXCLUDE) ||
+            el.matches('main,body,html') || el.querySelector('main,textarea,[contenteditable="true"],[data-message-group-id],.wrtn-markdown,[data-stat-index],[role="dialog"]')) return false;
+        if (site && el.closest('main')) return false;
+        const r = el.getBoundingClientRect();
+        if (r.width < Math.min(260, innerWidth * .55) || r.height > 144 || r.top < -180 || r.top > 180 || r.bottom > 280) return false;
+        if (r.height < 24 && !explicit) return false;
+        if (r.height < 24 && !el.matches('.h-12,[class~="h-[48px]"],div[height="56"]')) return false;
+        return el.querySelectorAll('button,[role="button"],a').length >= (explicit ? 1 : 2);
+    }
     function findGlobalHeader() {
-        const direct = document.getElementById('wrtn-custom-global-header') || document.querySelector('[data-crack-ui-header="1"], [data-cmu-global-header="1"]');
-        if (direct instanceof HTMLElement)
-            return direct;
-        const byHeight = document.querySelector('div[height="56"][width="100%"]');
-        if (byHeight instanceof HTMLElement)
-            return byHeight;
-        const found = Array.from(document.querySelectorAll('div, header')).find(el => {
-            if (!(el instanceof HTMLElement))
-                return false;
-            if (el.closest?.(`#${ID.panel}, #${ID.toolbarWrapper}`))
-                return false;
-            const rect = el.getBoundingClientRect();
-            if (rect.top > 90 || rect.bottom < 0)
-                return false;
-            if (rect.height < 44 || rect.height > 78)
-                return false;
-            if (rect.width < Math.min(320, window.innerWidth * .75))
-                return false;
-            const hasHome = !!el.querySelector('a[href="/"], a[href^="/"]');
-            const hasSearch = !!el.querySelector('input[placeholder*="검색"], input[type="search"]');
-            const hasButtons = el.querySelectorAll('button').length >= 2;
-            const cls = String(el.className || '');
-            const looksHeader = /justify-between|items-center|border-b|bg-bg_screen|h-12|z-\[/.test(cls);
-            return (hasSearch && hasButtons) || (hasHome && hasButtons && looksHeader);
-        });
-        return found || null;
+        for (const el of document.querySelectorAll(CMU_HEADER_SITE))
+            if (cmuHeaderRow(el, true, true)) return el;
+        for (const el of document.querySelectorAll('header,[role="banner"]')) {
+            if (!el.querySelector('a[href="/"],img[alt="크랙"],[aria-label="크랙"],[aria-label="Crack"]')) continue;
+            if (cmuHeaderRow(el, true)) return el;
+        }
+        // Only immediate siblings of the main layout, not the entire document.
+        for (let el = document.querySelector('main'), i = 0; el && i < 5 && el !== document.body; el = el.parentElement, i++) {
+            const prev = el.previousElementSibling;
+            if (!prev) continue;
+            for (const row of [prev, ...Array.from(prev.children).slice(0, 8)]) {
+                if (row.matches(CMU_HEADER_ROOM)) continue;
+                const branded = row.querySelector('a[href="/"],img[alt="크랙"],[aria-label="크랙"],[aria-label="Crack"]');
+                const nameless = !row.textContent.trim() && row.querySelectorAll('svg').length >= 2 && row.querySelectorAll('button,[role="button"]').length >= 2;
+                if ((branded || nameless) && cmuHeaderRow(row, true)) return row;
+            }
+        }
+        return null;
+    }
+    function cmuFindRoomHeader(site) {
+        const main = document.querySelector('main');
+        const seen = new Set();
+        const check = (el, explicit) => {
+            if (!el || seen.has(el) || site?.contains(el) || (site && el.contains(site)) || el.matches(CMU_HEADER_SITE)) return false;
+            seen.add(el);
+            return cmuHeaderRow(el, false, explicit);
+        };
+        if (main) for (const el of main.querySelectorAll(CMU_HEADER_ROOM + ',header')) {
+            if (check(el, el.matches(CMU_HEADER_ROOM))) return el;
+        }
+        for (const el of document.querySelectorAll(CMU_HEADER_ROOM)) {
+            if (check(el, true)) return el;
+        }
+        // For anonymous divs only inspect the immediately adjacent layout row.
+        // Never enumerate every button / link inside a long chat.
+        const anchor = main?.querySelector('.stick-to-bottom,[data-message-group-id]');
+        for (let el = anchor, i = 0; el && i < 7 && main.contains(el); el = el.parentElement, i++) {
+            const prev = el.previousElementSibling;
+            if (!prev) continue;
+            for (const row of [prev, ...Array.from(prev.children).slice(0, 8)]) {
+                if (row.matches('header,[role="banner"],.h-12.justify-between') && check(row, row.matches(CMU_HEADER_ROOM))) return row;
+            }
+        }
+        return null;
     }
     function restoreGlobalHeaderShellLayout() {
         const shell = CMU_HEADER_SHELL.element;
-        if (shell instanceof HTMLElement) {
-            try {
-                if (shell.getAttribute('data-cmu-global-header-shell') === '1') {
-                    if (CMU_HEADER_SHELL.paddingTop)
-                        shell.style.setProperty('padding-top', CMU_HEADER_SHELL.paddingTop, CMU_HEADER_SHELL.paddingTopPriority || '');
-                    else
-                        shell.style.removeProperty('padding-top');
-                    shell.removeAttribute('data-cmu-global-header-shell');
-                }
-            }
-            catch (_) { }
-        }
+        if (shell) shell.removeAttribute('data-cmu-global-header-shell');
         CMU_HEADER_SHELL.element = null;
-        CMU_HEADER_SHELL.paddingTop = '';
-        CMU_HEADER_SHELL.paddingTopPriority = '';
     }
     function findGlobalHeaderShell(header) {
-        if (!(header instanceof HTMLElement))
-            return null;
-        const shell = header.parentElement;
-        if (!(shell instanceof HTMLElement) || shell === document.body || shell === document.documentElement)
-            return null;
-        const cls = String(shell.className || '');
-        const hasKnownPaddingClass = cls.includes('pt-[56px]');
-        let computedPadding = 0;
-        try {
-            computedPadding = parseFloat(getComputedStyle(shell).paddingTop) || 0;
-        }
-        catch (_) { }
-        const looksViewportShell = /(?:^|\s)(?:h-screen|min-h-screen|h-dvh|min-h-dvh)(?:\s|$)/.test(cls) ||
-            !!shell.querySelector?.(':scope > .relative.flex.h-full, :scope > main');
-        if (!looksViewportShell)
-            return null;
-        if (!hasKnownPaddingClass && !(computedPadding >= 48 && computedPadding <= 64))
-            return null;
-        return shell;
+        const shell = header?.parentElement;
+        if (!(shell instanceof HTMLElement) || shell === document.body || shell === document.documentElement) return null;
+        if (!shell.querySelector('main,:scope > .relative.flex.h-full')) return null;
+        // Known header reservation only; don't zero unrelated body/textarea margins.
+        return shell.classList.contains('pt-[56px]') || shell.classList.contains('md:pt-[56px]') ||
+            Math.abs((parseFloat(getComputedStyle(shell).paddingTop) || 0) - 56) <= 1 ? shell : null;
     }
-    function syncGlobalHeaderShellLayout(header = findGlobalHeader()) {
-        const shouldCollapse = shouldRun() && settings.autoHideHeader && isEpisodePath() &&
-            document.documentElement.classList.contains('cmu-auto-hide') && !cmuUserNoteGuardActive();
-        if (!shouldCollapse) {
-            restoreGlobalHeaderShellLayout();
-            return null;
+    function cmuHeaderMarkGaps() {
+        const h = CMU_HEADER;
+        const shell = h.site ? findGlobalHeaderShell(h.site) : null;
+        // Existing marked shell computes as zero. Retain only while it owns the same header.
+        const next = shell || (CMU_HEADER_SHELL.element === h.site?.parentElement ? CMU_HEADER_SHELL.element : null);
+        if (CMU_HEADER_SHELL.element !== next) restoreGlobalHeaderShellLayout();
+        if (next) { CMU_HEADER_SHELL.element = next; setAttrIfMissing(next, 'data-cmu-global-header-shell', '1'); }
+        const gaps = new Map();
+        for (const row of [h.site, h.room]) {
+            if (!row?.isConnected) continue;
+            // A dedicated single-child header holder or empty adjacent known-height spacer only.
+            const parent = row.parentElement;
+            if (parent && !parent.matches('main,body,html') && !parent.closest(CMU_HEADER_EXCLUDE) &&
+                parent.childElementCount === 1 && parent.firstElementChild === row &&
+                parent.matches('.h-0,.h-12,[class~="h-[48px]"],[class~="h-[56px]"]')) gaps.set(parent, 'host');
+            const sibling = row.nextElementSibling;
+            if (sibling && !sibling.childElementCount && !sibling.textContent.trim() && !sibling.hasAttribute('role') &&
+                sibling.matches('div.h-12,div[class~="h-[48px]"],div[class~="h-[56px]"]')) gaps.set(sibling, 'slot');
+            // Only a directly adjacent main/viewport with a known header padding class.
+            if (sibling?.matches('main,[class~="stick-to-bottom"],.relative.flex.h-full')) gaps.set(sibling, 'viewport');
         }
-        const shell = findGlobalHeaderShell(header);
-        if (!(shell instanceof HTMLElement)) {
-            restoreGlobalHeaderShellLayout();
-            return null;
-        }
-        if (CMU_HEADER_SHELL.element !== shell) {
-            restoreGlobalHeaderShellLayout();
-            CMU_HEADER_SHELL.element = shell;
-            CMU_HEADER_SHELL.paddingTop = shell.style.getPropertyValue('padding-top');
-            CMU_HEADER_SHELL.paddingTopPriority = shell.style.getPropertyPriority('padding-top');
-        }
-        shell.setAttribute('data-cmu-global-header-shell', '1');
-        shell.style.setProperty('padding-top', '0px', 'important');
-        return shell;
+        for (const el of h.gaps) if (!gaps.has(el)) el.removeAttribute('data-cmu-header-gap');
+        for (const [el, kind] of gaps) setAttrIfMissing(el, 'data-cmu-header-gap', kind);
+        h.gaps = new Set(gaps.keys());
     }
-    function markGlobalHeader() {
-        const header = findGlobalHeader();
-        if (header && !header.closest(`#${ID.panel}`))
-            header.setAttribute('data-cmu-global-header', '1');
-        syncGlobalHeaderShellLayout(header);
+    function cmuClearHeaderRow(el) {
+        if (!el) return;
+        el.removeAttribute('data-cmu-nav-kind');
+        el.removeAttribute('data-cmu-global-header');
+        el.style.removeProperty('--cmu-room-offset');
+        el.style.removeProperty('--cmu-nav-display');
+        el.style.removeProperty('--cmu-nav-min-height');
+    }
+    function cmuMarkHeaderRow(el, kind) {
+        if (!el.hasAttribute('data-cmu-nav-kind')) {
+            const display = getComputedStyle(el).display;
+            if (display !== 'none') el.style.setProperty('--cmu-nav-display', display);
+            // Enforce only known native minimum row height, not a frozen measured height.
+            const min = el.matches('div[height="56"],[class~="h-[56px]"]') ? 56 :
+                el.matches('.h-12,[class~="h-[48px]"]') ? 48 : 0;
+            if (min) el.style.setProperty('--cmu-nav-min-height', min + 'px');
+        }
+        setAttrIfMissing(el, 'data-cmu-nav-kind', kind);
+    }
+    function cmuCloseSiteMenu() {
+        clearTimeout(headerHideTimer); headerHideTimer = 0;
+        document.documentElement.classList.remove('cmu-header-reveal');
+    }
+    function cmuCloseRoomMenu() {
+        clearTimeout(CMU_HEADER.roomTimer); CMU_HEADER.roomTimer = 0;
+        document.documentElement.classList.remove('cmu-room-reveal');
+    }
+    function cmuReleaseHeaders() {
+        const h = CMU_HEADER;
+        cmuCloseSiteMenu(); cmuCloseRoomMenu(); h.press = null;
+        cmuClearHeaderRow(h.site); cmuClearHeaderRow(h.room);
+        for (const el of h.gaps) el.removeAttribute('data-cmu-header-gap');
+        h.gaps.clear(); h.site = h.room = null; h.path = ''; h.lastScan = -Infinity;
+        document.documentElement.classList.remove('cmu-site-header-ready');
+        restoreGlobalHeaderShellLayout();
+    }
+    function markGlobalHeader(force = false) {
+        if (!cmuHeaderEnabled()) { cmuReleaseHeaders(); return; }
+        if (document.hidden) return;
+        const h = CMU_HEADER;
+        if (h.path !== location.pathname) cmuReleaseHeaders();
+        h.path = location.pathname;
+        if (h.site?.isConnected && h.room?.isConnected && !force) return;
+        // Cache hits avoid geometry reads; failures retry only on existing boot/router or explicit tap.
+        const detached = (h.site && !h.site.isConnected) || (h.room && !h.room.isConnected);
+        if (!force && !detached && performance.now() - h.lastScan < 700) return;
+        h.lastScan = performance.now();
+        if (!h.site?.isConnected) { cmuCloseSiteMenu(); cmuClearHeaderRow(h.site); h.site = findGlobalHeader(); }
+        if (!h.room?.isConnected || h.room === h.site) { cmuCloseRoomMenu(); if (h.room !== h.site) cmuClearHeaderRow(h.room); h.room = cmuFindRoomHeader(h.site); }
+        if (h.site) { cmuMarkHeaderRow(h.site, 'site'); setAttrIfMissing(h.site, 'data-cmu-global-header', '1'); }
+        else cmuCloseSiteMenu();
+        if (h.room) cmuMarkHeaderRow(h.room, 'room');
+        else cmuCloseRoomMenu();
+        document.documentElement.classList.toggle('cmu-site-header-ready', !!h.site);
+        cmuHeaderMarkGaps();
+        cmuSyncHeaderOffset();
+    }
+    function cmuSyncHeaderOffset() {
+        const h = CMU_HEADER;
+        if (!h.room?.isConnected) return;
+        const val = (h.site?.isConnected ? h.site.getBoundingClientRect().height : 0) + 'px';
+        if (h.room.style.getPropertyValue('--cmu-room-offset') !== val) h.room.style.setProperty('--cmu-room-offset', val);
+    }
+    function cmuHeaderGestureBlocked() {
+        const root = document.documentElement;
+        return !cmuHeaderEnabled() || root.matches('.cmu-panel-open,.cmu-mobile-room-panel-open,.cmu-mobile-chat-list-open,.cmu-user-note-open,.cmu-swipe-modal-shield') ||
+            LOG_CAPTURE.active || LOG_CAPTURE.previewOpen || cmuMenuSwipeModalOpen();
     }
     function ensureTopRevealZone() {
         let zone = document.getElementById(ID.topZone);
-        if (!zone) {
-            zone = document.createElement('div');
-            zone.id = ID.topZone;
-            zone.addEventListener('mouseenter', () => {
-                if (isMobileLike())
-                    return;
-                revealHeaderTemporarily();
-            });
-            zone.addEventListener('pointerdown', () => {
-                if (!isMobileLike())
-                    revealHeaderTemporarily();
-            });
-            (document.body || document.documentElement).appendChild(zone);
-        }
+        if (!zone) { zone = document.createElement('div'); zone.id = ID.topZone; (document.body || document.documentElement).appendChild(zone); }
         let handle = document.getElementById(ID.topHandle);
-        if (!handle) {
-            handle = document.createElement('div');
-            handle.id = ID.topHandle;
-            handle.setAttribute('role', 'button');
-            handle.setAttribute('aria-label', '상단바 열기');
-            zone.appendChild(handle);
-            const open = (e) => {
-                if (cmuUserNoteGuardActive())
-                    return;
-                if (e) {
-                    e.preventDefault?.();
-                    e.stopPropagation?.();
-                }
-                revealHeaderTemporarily();
-            };
-            handle.addEventListener('pointerdown', open, { passive: false });
-            handle.addEventListener('touchstart', open, { passive: false });
-            handle.addEventListener('click', open, { passive: false });
+        if (handle) { if (handle.parentElement !== zone) zone.appendChild(handle); return; }
+        handle = document.createElement('div'); handle.id = ID.topHandle; handle.tabIndex = 0;
+        handle.setAttribute('role', 'button'); handle.setAttribute('aria-label', '크랙 사이트 메뉴 열기'); zone.appendChild(handle);
+        let press = null, suppressUntil = 0;
+        const cancel = () => { press = null; suppressUntil = performance.now() + 700; };
+        const open = e => { if (!cmuHeaderEnabled()) return; e.preventDefault(); e.stopPropagation(); revealHeaderTemporarily(); };
+        const moved = e => !press || press.id !== e.pointerId || Math.hypot(e.clientX-press.x,e.clientY-press.y)>9;
+        if (window.PointerEvent) {
+            handle.addEventListener('pointerdown', e => {
+                if (e.isPrimary === false || e.button !== 0) { cancel(); return; }
+                press = {id:e.pointerId,x:e.clientX,y:e.clientY,at:performance.now(),path:location.pathname};
+                try { handle.setPointerCapture(e.pointerId); } catch (_) {}
+            });
+            handle.addEventListener('pointermove', e => { if (press && moved(e)) cancel(); });
+            handle.addEventListener('pointercancel', cancel);
+            handle.addEventListener('lostpointercapture', () => { if (press) cancel(); });
+            handle.addEventListener('pointerup', e => { const tap = !moved(e) && performance.now()-press.at<500 && press.path===location.pathname; cancel(); if(tap) open(e); });
         }
-        else if (handle.parentElement !== zone) {
-            zone.appendChild(handle);
-        }
+        handle.addEventListener('click', e => { if (performance.now() >= suppressUntil) open(e); else { e.preventDefault(); e.stopPropagation(); } });
+        handle.addEventListener('keydown', e => { if (!e.repeat && (e.key === 'Enter' || e.key === ' ')) open(e); });
     }
     function revealHeaderTemporarily() {
-        if (!shouldRun() || !settings.autoHideHeader || !isEpisodePath())
-            return;
-        document.documentElement.classList.add('cmu-header-reveal');
-        clearTimeout(headerHideTimer);
-        headerHideTimer = setTimeout(() => {
-            if (!document.getElementById(ID.panel)?.classList.contains('open')) {
-                document.documentElement.classList.remove('cmu-header-reveal');
+        if (cmuHeaderGestureBlocked()) return;
+        markGlobalHeader(!CMU_HEADER.site?.isConnected);
+        if (!CMU_HEADER.site?.isConnected) return;
+        cmuSyncHeaderOffset(); document.documentElement.classList.add('cmu-header-reveal');
+        clearTimeout(headerHideTimer); headerHideTimer = setTimeout(cmuCloseSiteMenu, 2600);
+    }
+    function cmuToggleRoomMenu() {
+        if (cmuHeaderGestureBlocked()) return;
+        if (document.documentElement.classList.contains('cmu-room-reveal')) { cmuCloseRoomMenu(); return; }
+        markGlobalHeader(!CMU_HEADER.room?.isConnected);
+        if (!CMU_HEADER.room?.isConnected) return;
+        cmuSyncHeaderOffset(); document.documentElement.classList.add('cmu-room-reveal');
+        clearTimeout(CMU_HEADER.roomTimer); CMU_HEADER.roomTimer = setTimeout(cmuCloseRoomMenu, 5000);
+    }
+    function cmuRoomTapTarget(el) {
+        if (!(el instanceof HTMLElement) || !el.closest('main') || el.closest(CMU_HEADER_EXCLUDE.replace(',[data-message-group-id],.wrtn-markdown,.markdown-body,.prose','') +
+            ',[data-cmu-nav-kind],header,nav,footer,button,a,input,textarea,select,label,summary,details,pre,code,video,audio,img,canvas,iframe,[role="button"],[role="link"],[aria-haspopup],[data-stat-index],[data-cmu-stat-bar],[data-sgb-codeblock],.wrtn-codeblock,[data-cmu-composer-expand-host]:not(main),[data-cmu-theme-input-box]:not(main),[data-action]')) return false;
+        const main = CMU_HEADER.room?.closest('main') || document.querySelector('main');
+        return !!main?.contains(el);
+    }
+    function cmuHitsRoomText(el, x, y) {
+        try {
+            const caret = document.caretPositionFromPoint?.(x,y) || document.caretRangeFromPoint?.(x,y);
+            const node = caret?.offsetNode || caret?.startContainer;
+            const offset = caret?.offset ?? caret?.startOffset;
+            if (node?.nodeType === Node.TEXT_NODE && node.length && el.contains(node)) {
+                const range = document.createRange(); range.setStart(node, Math.max(0,offset-1)); range.setEnd(node, Math.min(node.length,offset+1));
+                return [...range.getClientRects()].some(r=>x>=r.left-1 && x<=r.right+1 && y>=r.top && y<=r.bottom);
             }
-        }, 2600);
+        } catch (_) {}
+        // Fail closed on text nodes when caret geometry is unavailable.
+        return [...el.childNodes].some(n=>n.nodeType===Node.TEXT_NODE && n.textContent.trim());
+    }
+    function cmuIsRoomBlank(e) {
+        return cmuRoomTapTarget(e.target) && document.getSelection()?.isCollapsed !== false && !cmuHitsRoomText(e.target,e.clientX,e.clientY);
+    }
+    function cmuBindRoomTaps() {
+        const options = {capture:true,passive:true};
+        const h = CMU_HEADER;
+        const cancel = () => { h.press = null; };
+        if (!window.PointerEvent) {
+            cmuListen(document,'click',e=>{if(e.button===0 && cmuIsRoomBlank(e)) cmuToggleRoomMenu();},options);
+            return;
+        }
+        cmuListen(document,'pointerdown',e=>{
+            cancel();
+            if (e.isPrimary===false || e.button!==0 || !cmuHeaderEnabled() || !cmuRoomTapTarget(e.target) || document.getSelection()?.isCollapsed===false) return;
+            h.press={id:e.pointerId,x:e.clientX,y:e.clientY,at:performance.now(),target:e.target,path:location.pathname};
+        },options);
+        const moved=(p,e)=>p.id!==e.pointerId||Math.hypot(e.clientX-p.x,e.clientY-p.y)>9;
+        cmuListen(document,'pointermove',e=>{if(h.press&&moved(h.press,e))cancel();},options);
+        cmuListen(document,'pointercancel',cancel,options);
+        cmuListen(document,'contextmenu',cancel,options);
+        cmuListen(document,'scroll',()=>{if(h.press)cancel();},options);
+        cmuListen(document,'pointerup',e=>{
+            const p=h.press;cancel();
+            if(!p||p.target!==e.target||moved(p,e)||performance.now()-p.at>480||p.path!==location.pathname||!cmuIsRoomBlank(e))return;
+            cmuToggleRoomMenu();
+        },options);
     }
     function getInputText(input = findChatInput()) {
         if (!(input instanceof Element))
@@ -13754,22 +13837,246 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
             return null;
         }
     }
+    // Cracker ledger only: leave website and all other extension data untouched.
+    // Legacy values are read until the first successful write to the script's own store.
+    const CMU_LEDGER = (() => {
+        const prefix = 'cmu.ledger.v1:';
+        const available = typeof GM_getValue === 'function' && typeof GM_setValue === 'function' && typeof GM_listValues === 'function' && typeof GM_deleteValue === 'function';
+        let channel = null;
+        const getItem = key => {
+            if (!available) return localStorage.getItem(key);
+            const value = GM_getValue(prefix + key, false);
+            if (value === false) return localStorage.getItem(key);
+            if (value === null || typeof value === 'string') return value;
+            throw new Error('LedgerStoreInvalidValue');
+        };
+        const notify = () => { try { channel?.postMessage('changed'); } catch (_) {} };
+        const setItem = (key, value) => {
+            value = String(value);
+            if (available) {
+                GM_setValue(prefix + key, value);
+                if (GM_getValue(prefix + key, false) !== value) throw new Error('LedgerStoreVerifyFailed');
+            } else {
+                localStorage.setItem(key, value);
+                if (localStorage.getItem(key) !== value) throw new Error('LedgerStoreVerifyFailed');
+            }
+            notify();
+        };
+        const keys = () => {
+            const all = new Set();
+            for (let i=0; i<localStorage.length; i++) { const key=localStorage.key(i); if (key) all.add(key); }
+            if (available) {
+                const stored = GM_listValues();
+                if (!Array.isArray(stored)) throw new Error('LedgerStoreListFailed');
+                for (const key of stored) if (key.startsWith(prefix)) all.add(key.slice(prefix.length));
+            }
+            return [...all];
+        };
+        const listen = callback => {
+            if (typeof BroadcastChannel !== 'function' || channel) return;
+            try { channel = new BroadcastChannel('cmu-cracker-ledger-v1'); channel.onmessage = event => { if (event.data === 'changed') callback(); }; }
+            catch (_) { channel = null; }
+        };
+        const close = () => { try { channel?.close(); } catch (_) {} channel = null; };
+        return { getItem, setItem, keys, listen, close, available };
+    })();
+    // Explicit maintenance only. The live GM ledger is authoritative; preserve divergent legacy snapshots separately.
+    function cmuLegacyLedgerKeys() {
+        const prefixes = [CAC.costsPrefix, CAC.deletedPrefix, DASH.cumPrefix];
+        const exact = new Set([CAC.claimedHistory, DASH.claimedHistory]);
+        const keys = [];
+        for (let i = 0; i < localStorage.length; i++) {
+            const key = localStorage.key(i);
+            if (key && (exact.has(key) || prefixes.some(p => key.startsWith(p) && key.length > p.length))) keys.push(key);
+        }
+        return keys;
+    }
+    function cmuLegacyLedgerSnapshot() {
+        return cmuLegacyLedgerKeys().map(key => ({key, raw: localStorage.getItem(key)})).filter(row => row.raw !== null);
+    }
+    function cmuLegacyLedgerMigrate(rows) {
+        if (!CMU_LEDGER.available) throw new Error('GMUnavailable');
+        const livePrefix = 'cmu.ledger.v1:';
+        const archivePrefix = 'cmu.legacy-ledger.archive.v1:';
+        const planned = [];
+        const valid = (key, value) => {
+            if (typeof value !== 'string') return false;
+            try {
+                const x = JSON.parse(value);
+                return !!x && typeof x === 'object' && !Array.isArray(x) && (!key.startsWith(DASH.cumPrefix) || (Number.isFinite(x.sum) && x.sum >= 0 && (x.counted == null || (typeof x.counted === 'object' && !Array.isArray(x.counted)))));
+            } catch (_) { return false; }
+        };
+        // Phase 1: verify or copy every candidate. Nothing is removed during this phase.
+        for (const {key, raw} of rows) {
+            if (!valid(key, raw)) throw new Error('InvalidLegacyRecord');
+            if (localStorage.getItem(key) !== raw) throw new Error('LegacyChanged');
+            const liveKey = livePrefix + key;
+            let current = GM_getValue(liveKey, false);
+            if (current === false) {
+                GM_setValue(liveKey, raw);
+                current = raw;
+            }
+            if (!valid(key, current) || GM_getValue(liveKey, false) !== current) throw new Error('LiveVerifyFailed');
+            let backupKey = liveKey;
+            if (current !== raw) {
+                backupKey = archivePrefix + key;
+                const previous = GM_getValue(backupKey, false);
+                if (previous !== false && previous !== raw) throw new Error('ArchiveConflict');
+                if (previous === false) GM_setValue(backupKey, raw);
+                if (GM_getValue(backupKey, false) !== raw) throw new Error('ArchiveVerifyFailed');
+            }
+            planned.push({key, raw, liveKey, current, backupKey});
+        }
+        // Phase 2: re-read all sources and both destination copies before deleting anything.
+        for (const p of planned) {
+            if (localStorage.getItem(p.key) !== p.raw || GM_getValue(p.liveKey, false) !== p.current || GM_getValue(p.backupKey, false) !== p.raw) throw new Error('PreDeleteVerifyFailed');
+        }
+        let removed = 0, bytes = 0, skipped = 0;
+        for (const p of planned) {
+            try {
+                // Re-check per item too. The active copy is never overwritten or deleted here.
+                if (localStorage.getItem(p.key) !== p.raw || GM_getValue(p.liveKey, false) !== p.current || GM_getValue(p.backupKey, false) !== p.raw) { skipped++; continue; }
+                localStorage.removeItem(p.key);
+                if (localStorage.getItem(p.key) !== null) { skipped++; continue; }
+                removed++; bytes += 2 * (p.key.length + p.raw.length);
+            } catch (_) { skipped++; }
+        }
+        return {removed, bytes, skipped, archived: planned.filter(p => p.liveKey !== p.backupKey).length};
+    }
+    let cmuLegacyLedgerBusy = false;
+    async function cmuLegacyLedgerMaintenance() {
+        if (cmuLegacyLedgerBusy) return;
+        if (!CMU_LEDGER.available || !navigator?.locks?.request) { showToast('GM 전용 저장소 또는 안전 잠금 미지원 · 정리 중단'); return; }
+        let rows;
+        try { rows = cmuLegacyLedgerSnapshot(); }
+        catch (_) { showToast('기존 장부 읽기 실패 · 정리 중단'); return; }
+        if (!rows.length) { showToast('정리할 구형 크래커 장부 없음'); return; }
+        const size = rows.reduce((n,p) => n+2*(p.key.length+p.raw.length),0)/1048576;
+        if (!window.confirm(`구형 크래커 장부 ${rows.length}개 (약 ${size.toFixed(2)} MiB)를 전용 저장소에 확인·보존한 후 공용 원본만 정리할까요?\n최신 전용 기록은 덮어쓰지 않습니다. 다른 크랙 탭을 닫고 답변 생성이 끝난 뒤 실행하세요. 구버전으로 다운그레이드하면 이전된 장부를 읽지 못합니다.`)) return;
+        cmuLegacyLedgerBusy = true;
+        const status = msg => { for (const el of document.querySelectorAll('[data-cmu-legacy-ledger-status]')) el.textContent = msg; showToast(msg); };
+        try {
+            const result = await navigator.locks.request('cac-answer-cost-claim', {mode:'exclusive'}, () => {
+                if (!shouldRun() || CAC.pendingJobs.size || DASH.activeSession) throw new Error('GenerationActive');
+                const latest = cmuLegacyLedgerSnapshot();
+                const before = new Map(rows.map(p => [p.key,p.raw]));
+                if (latest.length !== rows.length || latest.some(p => before.get(p.key) !== p.raw)) throw new Error('LegacyChanged');
+                return cmuLegacyLedgerMigrate(latest);
+            });
+            status(`정리 ${result.removed}개 · 약 ${(result.bytes/1048576).toFixed(2)} MiB 확보 · 별도 원본 보존 ${result.archived}개 · 보류 ${result.skipped}개`);
+        } catch (error) {
+            const reason = ['GMUnavailable','InvalidLegacyRecord','LegacyChanged','LiveVerifyFailed','ArchiveConflict','ArchiveVerifyFailed','PreDeleteVerifyFailed','GenerationActive'].includes(error?.message) ? error.message : (error?.name || 'Error');
+            status(`정리 중단 (${reason}) · 공용 원본 유지`);
+        } finally { cmuLegacyLedgerBusy = false; }
+    }
+    // Explicit, scoped cleanup only. Never touch other scripts, chat text, pending or cumulative totals.
+    function cmuCleanupPlan(kind, room = '', now = Date.now()) {
+        const currentRoom = getChatId();
+        const plan = [];
+        if (kind === 'cache') {
+            for (let i = 0; i < localStorage.length; i++) {
+                const key = localStorage.key(i);
+                const prefix = [LS.dashboardCachePrefix, DASH.roomStatsPrefix].find(p => key?.startsWith(p));
+                if (!prefix || key.slice(prefix.length) === currentRoom) continue;
+                const raw = localStorage.getItem(key);
+                try {
+                    const value = JSON.parse(raw);
+                    const at = Number(value?.cachedAt || 0);
+                    const age = prefix === LS.dashboardCachePrefix ? 5 * 60000 : 7 * 86400000;
+                    if (value && typeof value === 'object' && at > 0 && now - at > age) plan.push({ key, raw, next: null, local: true, count: 1 });
+                } catch (_) { } // Unknown data is preserved.
+            }
+        } else if (kind === 'expired') {
+            for (const key of CMU_LEDGER.keys()) {
+                const isClaim = key === CAC.claimedHistory || key === DASH.claimedHistory;
+                const isDeleted = key.startsWith(CAC.deletedPrefix);
+                if (!isClaim && !isDeleted) continue;
+                const raw = CMU_LEDGER.getItem(key);
+                if (raw === null) continue;
+                try {
+                    const value = JSON.parse(raw);
+                    if (!value || typeof value !== 'object' || Array.isArray(value)) continue;
+                    const cutoff = now - (isClaim ? CAC.claimedKeepMs : CAC.deletedKeepMs);
+                    let count = 0;
+                    for (const [id, item] of Object.entries(value)) {
+                        const at = typeof item === 'number' ? item : Number(item?.claimedAt || 0);
+                        if (Number.isFinite(at) && at > 0 && at < cutoff) { delete value[id]; count++; }
+                    }
+                    if (count) plan.push({ key, raw, next: JSON.stringify(value), local: false, count });
+                } catch (_) { } // Unknown formats are preserved.
+            }
+        } else if (kind === 'room' && isObjectId(room) && room !== currentRoom) {
+            const key = CAC.costsPrefix + room;
+            const raw = CMU_LEDGER.getItem(key);
+            if (raw !== null) {
+                const value = JSON.parse(raw);
+                if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('InvalidRoomLedger');
+                const count = Object.keys(value).length;
+                if (count) plan.push({ key, raw, next: '{}', local: false, count });
+            }
+        }
+        return plan;
+    }
+    function cmuCleanupApply(plan) {
+        const read = p => p.local ? localStorage.getItem(p.key) : CMU_LEDGER.getItem(p.key);
+        if (plan.some(p => read(p) !== p.raw)) throw new Error('CleanupChanged');
+        let count = 0, bytes = 0, skipped = 0;
+        for (const p of plan) {
+            try {
+                if (read(p) !== p.raw) { skipped++; continue; }
+                if (p.local) localStorage.removeItem(p.key);
+                else CMU_LEDGER.setItem(p.key, p.next);
+                if (read(p) !== p.next) { skipped++; continue; }
+                if (!p.local && p.key === CAC.costsPrefix + CAC.costsCacheChatId) { CAC.costsCache = null; CAC.costsCacheChatId = ''; }
+                count += p.count;
+                bytes += Math.max(0, 2 * (p.raw.length - (p.next?.length || 0) + (p.local ? p.key.length : 0)));
+            } catch (_) { skipped++; }
+        }
+        return {count, bytes, skipped};
+    }
+    async function cmuSelectiveClean(kind) {
+        if (cmuLegacyLedgerBusy) return;
+        if (!navigator?.locks?.request || !CMU_LEDGER.available) { showToast('안전 잠금 또는 GM 저장소 미지원 · 정리 중단'); return; }
+        let room = '';
+        if (kind === 'room') {
+            room = String(window.prompt('다른 방의 URL에서 마지막 24자리 채팅방 ID를 복사해 입력하세요. 현재 방은 보호됩니다. 누적 사용량·중복 방지 기록은 유지합니다.', '') || '').trim();
+            if (!room) return;
+            if (!isObjectId(room) || room === getChatId()) { showToast('잘못된 ID 또는 현재 방 · 정리 중단'); return; }
+        }
+        const status = msg => { for (const el of document.querySelectorAll('[data-cmu-legacy-ledger-status]')) el.textContent = msg; showToast(msg); };
+        cmuLegacyLedgerBusy = true;
+        try {
+            const now = Date.now();
+            const plan = cmuCleanupPlan(kind, room, now);
+            if (!plan.length) { status('정리할 대상 없음'); return; }
+            const count = plan.reduce((n,p) => n+p.count,0);
+            const amount = plan.reduce((n,p) => n+Math.max(0, 2*(p.raw.length-(p.next?.length||0)+(p.local?p.key.length:0))),0);
+            const warning = kind === 'room' ? `방 ${room}\n답변별 사용량 ${count}건을 지웁니다. 기존 답변의 개별 숫자는 복구를 보장하지 않습니다. 누적과 거래 장부는 유지합니다.\n백업한 경우에만 진행하세요.` : `${count}건 · 약 ${(amount/1024).toFixed(1)} KiB 정리합니다. 누적 및 답변별 사용량은 유지합니다.`;
+            if (!window.confirm(warning+'\n다른 크랙 탭을 닫고 생성 종료 후 실행하세요. 진행할까요?')) return;
+            const result = await navigator.locks.request('cac-answer-cost-claim', {mode:'exclusive'}, () => {
+                if (!shouldRun() || CAC.pendingJobs.size || DASH.activeSession || (room && room === getChatId())) throw new Error('GenerationActive');
+                const next = cmuCleanupPlan(kind, room, now);
+                if (next.length !== plan.length || next.some((p,i) => p.key !== plan[i].key || p.raw !== plan[i].raw || p.next !== plan[i].next)) throw new Error('CleanupChanged');
+                return cmuCleanupApply(next);
+            });
+            status(`정리 ${result.count}건 · 약 ${(result.bytes/1024).toFixed(1)} KiB (${kind === 'cache' ? '공용' : '장부'}) · 보류 ${result.skipped}개`);
+        } catch (err) { status('정리 중단 · '+(err?.name || 'Error')+' · 대상 변경 또는 생성 중 여부 확인'); }
+        finally { cmuLegacyLedgerBusy = false; }
+    }
     function loadCumCache(chatId) {
         if (!chatId)
             return { sum: 0, counted: {} };
         try {
-            const raw = JSON.parse(localStorage.getItem(DASH.cumPrefix + chatId) || 'null');
+            const raw = JSON.parse(CMU_LEDGER.getItem(DASH.cumPrefix + chatId) || 'null');
             if (raw && typeof raw.sum === 'number')
                 return { sum: raw.sum, counted: raw.counted || {} };
         }
         catch (_) { }
         return { sum: 0, counted: {} };
     }
-    function saveCumCache(chatId, v) { try {
-        if (chatId)
-            localStorage.setItem(DASH.cumPrefix + chatId, JSON.stringify(v));
+    function saveCumCache(chatId, v) {
+        if (chatId) CMU_LEDGER.setItem(DASH.cumPrefix + chatId, JSON.stringify(v));
     }
-    catch (_) { } }
     function dashSnapshotKey(chatId) { return chatId ? LS.dashboardCachePrefix + chatId : ''; }
     function loadDashboardSnapshot(chatId) {
         try {
@@ -13806,7 +14113,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     function lastDiffKey(chatId) { return chatId ? DASH.lastDiffPrefix + chatId : ''; }
     function loadLastDeductedAmount(chatId) {
         try {
-            const v = parseInt(localStorage.getItem(lastDiffKey(chatId)), 10);
+            const v = parseInt(CMU_LEDGER.getItem(lastDiffKey(chatId)), 10);
             return Number.isFinite(v) && v > 0 ? v : 0;
         }
         catch (_) {
@@ -13815,7 +14122,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     }
     function saveLastDeductedAmount(chatId, amount) { try {
         if (chatId && amount > 0)
-            localStorage.setItem(lastDiffKey(chatId), String(amount));
+            CMU_LEDGER.setItem(lastDiffKey(chatId), String(amount));
     }
     catch (_) { } }
     function renderDashboardPlaceholder(label = '…') {
@@ -13861,10 +14168,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
             DASH.state.logs = snap.logs || null;
             if (snap.balance != null)
                 DASH.state.balance = snap.balance;
-            if (snap.cumulative != null)
-                DASH.state.cumulative = Number(snap.cumulative) || 0;
-            if (snap.lastDiff != null)
-                DASH.state.lastDiff = Number(snap.lastDiff) || 0;
+            // The persisted ledger is authoritative.
             renderDashboardParts();
         }
         else if (!changedRoom) {
@@ -13881,6 +14185,8 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
                 DASH.state.balance = balance.value;
             if (!shouldRun() || updateSeq !== DASH.updateSeq || getChatId() !== requestChatId || DASH.state.chatId !== requestChatId)
                 return;
+            DASH.state.cumulative = loadCumCache(requestChatId).sum || 0;
+            DASH.state.lastDiff = loadLastDeductedAmount(requestChatId);
             saveDashboardSnapshot(requestChatId);
             renderDashboardParts();
         }
@@ -14066,13 +14372,9 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         return ['hist', rec?.date || '', rec?.title || '', getConsumedCrackerAmount(rec), rec?.consumedType || '', rec?.product || ''].join('|');
     }
     function loadClaimedHistory() {
-        let claimed;
-        try {
-            claimed = JSON.parse(localStorage.getItem(DASH.claimedHistory) || '{}') || {};
-        }
-        catch (_) {
-            return {};
-        }
+        const raw = CMU_LEDGER.getItem(DASH.claimedHistory);
+        const claimed = raw === null ? {} : JSON.parse(raw);
+        if (!claimed || typeof claimed !== 'object' || Array.isArray(claimed)) throw new Error('LedgerDashboardClaimedInvalid');
         const cutoff = Date.now() - (14 * 24 * 60 * 60 * 1000);
         let changed = false;
         for (const [key, value] of Object.entries(claimed)) {
@@ -14082,12 +14384,10 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
                 changed = true;
             }
         }
-        if (changed)
-            saveClaimedHistory(claimed);
-        return claimed;
+        return claimed; // pruned values are persisted on the next locked claim
     }
     function saveClaimedHistory(v) { try {
-        localStorage.setItem(DASH.claimedHistory, JSON.stringify(v || {}));
+        CMU_LEDGER.setItem(DASH.claimedHistory, JSON.stringify(v || {}));
     }
     catch (_) { } }
     const HISTORY_FETCH_TTL_MS = 450;
@@ -14135,28 +14435,31 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
 
     async function claimConsumption(rec, chatId) {
         const amount = getConsumedCrackerAmount(rec);
-        if (!shouldRun() || !chatId || amount <= 0)
-            return 0;
+        if (!shouldRun() || !chatId || amount <= 0) return 0;
         const key = makeHistoryKey(rec);
         const claimed = loadClaimedHistory();
-        if (claimed[key])
-            return 0;
+        const owner = claimed[key];
+        if (owner && (!owner.chatId || owner.chatId !== chatId)) throw new Error('다른 방 또는 이전 소유의 차감 기록');
+        const rawCache = CMU_LEDGER.getItem(DASH.cumPrefix + chatId);
+        const cache = rawCache == null ? { sum: 0, counted: {} } : JSON.parse(rawCache);
+        if (!cache || !Number.isFinite(cache.sum) || cache.sum < 0 || (cache.counted != null && (typeof cache.counted !== 'object' || Array.isArray(cache.counted)))) throw new Error('기존 누적 저장 형식 오류 · 원본 보존');
+        const countedKey = `history:${key}`;
+        if (cache.counted?.[countedKey]) return 0;
+        // Write owner before amount; a same-room retry can finish a partial write.
         claimed[key] = { claimedAt: Date.now(), chatId, amount };
-        saveClaimedHistory(claimed);
-        const cache = loadCumCache(chatId);
-        const next = { sum: (Number(cache.sum) || 0) + amount, counted: { ...(cache.counted || {}), [`history:${key}`]: true } };
+        CMU_LEDGER.setItem(DASH.claimedHistory, JSON.stringify(claimed));
+        const next = { sum: (Number(cache.sum) || 0) + amount, counted: { ...(cache.counted || {}), [countedKey]: true } };
         saveCumCache(chatId, next);
         saveLastDeductedAmount(chatId, amount);
         if (getChatId() === chatId && DASH.state.chatId === chatId) {
             DASH.state.cumulative = next.sum;
-            DASH.state.lastDiff = amount;
+            DASH.state.lastDiff = loadLastDeductedAmount(chatId);
             saveDashboardSnapshot(chatId);
             DASH.lastHtml = '';
             renderDashboardParts();
         }
         return amount;
     }
-
     function finishDashboardGenerationSession({ chatId = '', forceFull = false } = {}) {
         if (!shouldRun())
             return;
@@ -15693,28 +15996,19 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         if (chatId === CAC.costsCacheChatId && CAC.costsCache !== null)
             return CAC.costsCache;
         CAC.costsCacheChatId = chatId;
-        CAC.costsCache = cacParseObject(localStorage.getItem(CAC.costsPrefix + chatId));
+        CAC.costsCache = cacParseObject(CMU_LEDGER.getItem(CAC.costsPrefix + chatId));
         return CAC.costsCache;
     }
     function cacSaveCosts(chatId, costs) {
-        if (!chatId)
-            return;
+        if (!chatId) return;
+        CMU_LEDGER.setItem(CAC.costsPrefix + chatId, JSON.stringify(costs || {}));
         CAC.costsCacheChatId = chatId;
         CAC.costsCache = costs || {};
-        try {
-            localStorage.setItem(CAC.costsPrefix + chatId, JSON.stringify(costs || {}));
-        }
-        catch (err) {
-            try {
-                console.debug(`${LOG} answer cost save failed`, err);
-            }
-            catch (_) { }
-        }
     }
     function cacLoadDeleted(chatId) {
         if (!chatId)
             return {};
-        const deleted = cacParseObject(localStorage.getItem(CAC.deletedPrefix + chatId));
+        const deleted = cacParseObject(CMU_LEDGER.getItem(CAC.deletedPrefix + chatId));
         const cutoff = Date.now() - CAC.deletedKeepMs;
         let changed = false;
         for (const [messageId, timestamp] of Object.entries(deleted)) {
@@ -15731,7 +16025,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         if (!chatId)
             return;
         try {
-            localStorage.setItem(CAC.deletedPrefix + chatId, JSON.stringify(deleted || {}));
+            CMU_LEDGER.setItem(CAC.deletedPrefix + chatId, JSON.stringify(deleted || {}));
         }
         catch (_) { }
     }
@@ -15739,7 +16033,9 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         return !!cacLoadDeleted(chatId)[cacNormalizeId(messageId)];
     }
     function cacLoadClaimedHistory() {
-        const claimed = cacParseObject(localStorage.getItem(CAC.claimedHistory));
+        const raw = CMU_LEDGER.getItem(CAC.claimedHistory);
+        const claimed = raw === null ? {} : JSON.parse(raw);
+        if (!claimed || typeof claimed !== 'object' || Array.isArray(claimed)) throw new Error('LedgerClaimedInvalid');
         const cutoff = Date.now() - CAC.claimedKeepMs;
         let changed = false;
         for (const [key, value] of Object.entries(claimed)) {
@@ -15749,13 +16045,11 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
                 changed = true;
             }
         }
-        if (changed)
-            cacSaveClaimedHistory(claimed);
-        return claimed;
+        return claimed; // pruned values are persisted on the next locked claim
     }
     function cacSaveClaimedHistory(claimed) {
         try {
-            localStorage.setItem(CAC.claimedHistory, JSON.stringify(claimed || {}));
+            CMU_LEDGER.setItem(CAC.claimedHistory, JSON.stringify(claimed || {}));
         }
         catch (_) { }
     }
@@ -15779,6 +16073,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         const owner = `${cacGetTabId()}:${Date.now()}:${Math.random().toString(36).slice(2)}`;
         const deadline = Date.now() + 3500;
         while (Date.now() < deadline) {
+            let entered = false;
             try {
                 const current = JSON.parse(localStorage.getItem(CAC.claimLock) || 'null');
                 if (!current || !current.ts || Date.now() - Number(current.ts) > 5000) {
@@ -15786,6 +16081,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
                     await sleep(25);
                     const confirmed = JSON.parse(localStorage.getItem(CAC.claimLock) || 'null');
                     if (confirmed?.owner === owner) {
+                        entered = true;
                         try {
                             return await callback();
                         }
@@ -15800,7 +16096,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
                     }
                 }
             }
-            catch (_) { }
+            catch (error) { if (entered) throw error; }
             await sleep(60 + Math.floor(Math.random() * 80));
         }
         throw new Error('Cost claim lock unavailable');
@@ -15874,27 +16170,36 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     async function cacClaimMeasuredCost(record, job) {
         const amount = cacGetConsumedAmount(record);
         const confidence = cmuHistoryConfidence(record, job);
-        if (!job?.chatId || !job?.messageId || amount <= 0 || confidence === 'reject') return null;
+        if (!job?.chatId || !isObjectId(job.messageId) || amount <= 0 || confidence === 'reject') return null;
         const historyKey = cacMakeHistoryKey(record);
         let measured = null;
         await cacWithClaimLock(async () => {
-            if (!cmuCostCollectionWanted() || cacIsDeleted(job.chatId, job.messageId)) return;
-            const costs = cacLoadCosts(job.chatId);
+            if (!shouldRun() || !(settings.answerCost || settings.dashboard) || cacIsDeleted(job.chatId, job.messageId)) return;
+            // Read storage again inside the lock, not the potentially stale render cache.
+            const rawCosts = CMU_LEDGER.getItem(CAC.costsPrefix + job.chatId);
+            const costs = rawCosts == null ? {} : JSON.parse(rawCosts);
+            if (!costs || typeof costs !== 'object' || Array.isArray(costs)) throw new Error('기존 답변별 저장 형식 오류 · 원본 보존');
             const existing = costs[job.messageId];
-            if (existing && Number(existing.amount) > 0) { measured = existing; return; }
+            if (existing && Number(existing.amount) > 0 && existing.historyKey !== historyKey) return;
             const claimed = cacLoadClaimedHistory();
-            if (claimed[historyKey]) return;
-            measured = { amount, confidence, historyKey, measuredAt: Date.now(), isReroll: !!job.isReroll };
+            const owner = claimed[historyKey];
+            if (owner && (owner.chatId !== job.chatId || owner.messageId !== job.messageId)) return;
+            const dashOwner = loadClaimedHistory()[makeHistoryKey(record)];
+            if (dashOwner && (!dashOwner.chatId || dashOwner.chatId !== job.chatId)) return;
+            const next = existing || { amount, confidence, historyKey, measuredAt: Date.now(), isReroll: !!job.isReroll };
+            // Keep same-owner retries possible if any write throws. Dashboard sum + counted key are one write.
             claimed[historyKey] = { claimedAt: Date.now(), chatId: job.chatId, messageId: job.messageId, amount, confidence };
-            costs[job.messageId] = measured;
-            cacSaveClaimedHistory(claimed);
+            CMU_LEDGER.setItem(CAC.claimedHistory, JSON.stringify(claimed));
+            if (settings.dashboard) {
+                await claimConsumption(record, job.chatId);
+                if (!loadCumCache(job.chatId).counted?.[`history:${makeHistoryKey(record)}`]) throw new Error('누적 저장 검증 실패');
+            }
+            costs[job.messageId] = next;
             cacSaveCosts(job.chatId, costs);
-            // One successful match supplies both displays; no second history polling loop.
-            if (settings.dashboard) await claimConsumption(record, job.chatId);
+            if (cacParseObject(CMU_LEDGER.getItem(CAC.costsPrefix + job.chatId))[job.messageId]?.historyKey !== historyKey) throw new Error('답변 저장 검증 실패');
+            measured = next;
         });
-        if (measured && getChatId() === job.chatId) {
-            cacRefreshCurrentRoom(job.chatId, job.messageId);
-        }
+        if (measured && getChatId() === job.chatId) cacRefreshCurrentRoom(job.chatId, job.messageId);
         return measured;
     }
     async function cacPollAndMeasure(job) {
@@ -16107,6 +16412,23 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         });
     }
     function cacBindStorageListener() {
+        let ledgerRefreshTimer = 0;
+        CMU_LEDGER.listen(() => {
+            if (ledgerRefreshTimer || !shouldRun()) return;
+            ledgerRefreshTimer = setTimeout(() => {
+                ledgerRefreshTimer = 0;
+                const chatId = getChatId();
+                if (!chatId) return;
+                CAC.costsCache = null; CAC.costsCacheChatId = '';
+                cacRefreshCurrentRoom(chatId);
+                if (settings.dashboard && DASH.state.chatId === chatId) {
+                    DASH.state.cumulative = loadCumCache(chatId).sum;
+                    DASH.state.lastDiff = loadLastDeductedAmount(chatId);
+                    DASH.lastHtml = ''; renderDashboardParts();
+                }
+            }, 120);
+        });
+        CMU_RESOURCES.cleanups.push(() => { clearTimeout(ledgerRefreshTimer); CMU_LEDGER.close(); });
         cmuListen(window, 'storage', event => {
             const chatId = getChatId();
             if (!chatId)
@@ -16115,6 +16437,9 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
                 CAC.costsCache = null;
                 CAC.costsCacheChatId = '';
                 cacRefreshCurrentRoom(chatId);
+            }
+            if (event.key === DASH.cumPrefix + chatId) {
+                if (settings.dashboard) scheduleDashboardUpdate(true);
             }
         });
     }
@@ -18931,7 +19256,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         return false;
     }
     function cmuNodeTouchesHeader(node) {
-        const selector = 'header, [data-cmu-global-header="1"], [data-cmu-global-header-shell="1"], div[height="56"][width="100%"]';
+        const selector = CMU_HEADER_SITE + ',' + CMU_HEADER_ROOM + ',header,[data-cmu-nav-kind],[data-cmu-global-header-shell]';
         return node instanceof Element && !!(node.matches?.(selector) || node.querySelector?.(selector));
     }
     function cmuNodeTouchesExternalThemeMarker(node) {
@@ -19049,7 +19374,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         if (inlineDirty)
             ensureInlineBlocks(input || findChatInput());
         if (headerDirty) {
-            markGlobalHeader();
+            markGlobalHeader(true);
             ensureLoreEntryButtonInRoomTopBar();
             ensureMobileEdgeMenuButtons();
         }
@@ -19331,6 +19656,9 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
                     CMU_DOM_ROUTER.statDirty = true;
                     dirty = true;
                 }
+            }
+            if (cmuHeaderEnabled() && ((CMU_HEADER.site && !CMU_HEADER.site.isConnected) || (CMU_HEADER.room && !CMU_HEADER.room.isConnected))) {
+                CMU_DOM_ROUTER.headerDirty = true; dirty = true;
             }
             CMU_DOM_WATCH.ownedRecords = new WeakMap();
             if (Array.from(CMU_DOM_WATCH.textRoots).some(root => !root.isConnected))
@@ -20234,10 +20562,8 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         cmuCloseMessageSelectSheet();
         cmuLogCaptureExitMode(true);
         cmuLogCaptureClosePreview(true);
-        restoreGlobalHeaderShellLayout();
-        if (!isEpisodePath()) {
-            document.documentElement.classList.remove('cmu-header-reveal');
-        }
+        cmuReleaseHeaders();
+        document.documentElement.classList.remove('cmu-auto-hide');
         BADGE.cacheKey = '';
         resetBadgeCacheIfNeeded();
         cancelIgxRequests();
@@ -20269,6 +20595,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         applyState();
         if (cmuUserNoteGuardActive())
             return;
+        markGlobalHeader(true);
         ensureMobileEdgeMenuButtons();
         scheduleCmuMenuSwipeZonePosition();
         scheduleMobileChatListPopoverLayoutSettle();
@@ -20356,6 +20683,10 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     cmuListen(window, 'focus', cmuNoteBack);
     cmuListen(document, 'visibilitychange', cmuNoteBack);
     cmuListen(window, 'pageshow', cmuNoteBack);
+    cmuBindRoomTaps();
+    cmuListen(document, 'visibilitychange', () => {
+        if (document.hidden) { CMU_HEADER.press = null; cmuCloseSiteMenu(); cmuCloseRoomMenu(); }
+    });
     cmuListen(window, 'storage', e => {
         if (e.key !== LS.settings && e.key !== null) return;
         const saved = loadSettings();
@@ -22498,11 +22829,11 @@ ${CCL_COLORS.map(([key,,color])=>'[data-cmu-room-color="'+key+'"]{border-left:5p
         // Flush user input before disabling scheduling and detaching the UI.
         try { cmuDraftFlush('dispose'); } catch (_) { }
         CMU_RUNTIME.disposed = true;
+        const safely = fn => { try { fn(); } catch (_) { } };
         safely(cmuProfileManagerStop);
         CMU_DRAFT.restoreToken += 1;
         CMU_DRAFT.verifyToken += 1;
-        const safely = fn => { try { fn(); } catch (_) { } };
-        safely(restoreGlobalHeaderShellLayout);
+        safely(cmuReleaseHeaders);
         safely(cmuDisposeResources);
         CMU_INPUT_COUNTER.disposed = true;
         safely(cleanupCmuInputCounter);
