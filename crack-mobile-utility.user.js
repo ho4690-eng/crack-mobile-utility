@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         📱 Crack Mobile Utility (모바일 유틸 합본)
 // @namespace    crack-mobile-utility
-// @version      4.12.12
-// @description  4.12.12: 사이트/방 상단바 수동 분리 · 제한된 탐색 · 여백 터치/스크롤 구분 · 방 이동 및 해제 원복. 4.12.11: 4.12.1 원본 집계 복귀 · GM 장부/출석 호환 유지 · 수동 선택 정리 · 자동 복구 및 진단 제거. 4.12.1: KST 자정 출석 재조회·선택형 자동 수령·복귀 확인·중복 방지·수동 대체. 4.12.0: 프로필 매니저 통합(키워드 검색·보관함·메모, 독립 ON/OFF, 공용 DOM 감시 재사용, 캐릭터 채팅 경로 지원). 4.11.4: 채팅목록 최근 대화순 정렬, 카드 전체 색 배경·테두리, 답변 완료 시 최근 대화 시각 반영. 4.11.2: 다른 버튼을 가리던 채팅목록 플로팅 버튼 제거, 톱니바퀴 설정 → 채팅 목록에서만 열기. 4.11.1: 답변 완성 때 자동 스크롤 막기(PC 상태 제어 방식), 전송·맨 아래 버튼 잠시 허용, 방 이동/해제 시 원복. 4.11.0: 모바일 채팅 한눈에 보기·검색·색·보관함 이동/정리·갈래 기록/지도, 40개씩 표시·보관함 지연 조회·닫을 때 읽기 중단. 4.10.0: 모바일 알림 탭(답변 완성·소리·요약 업데이트·크랙 새 알림·출석·설정 변경), 기존 통신 감시 재사용·추가 폴링 없음. 4.9.3: 크랙 모델 정보에 아르곤이 누락돼도 라디오존데 설정·조회 목록에 G4A 유지. 4.9.2: 라디오존데 아르곤(G4A) 추가, 최신 statistics 모델 목록 조회, 알려진 모델의 과거 실패 캐시 우선순위 수정. 4.9.1: 소설/채팅 전환을 새로고침 없이 바로(PC 합본과 같은 방식, 저장 실패 때는 되돌림), 로그 캡처 글 폭 넓힘(설정 '글 폭' 좁게·보통·넓게, 기본 480), 문단 앞 −·이름표 옆 × 로 빼고 + 로 되살리기, 미리보기·결과 화면이 상하좌우로 밀리거나 확대되던 것 잠금. 4.9.0: 로그 캡처 새로 짬 — 마지막 턴·최근 3턴·범위·유저 제외로 고르기, 미리보기가 곧 결과(문단·이름표 눌러 빼기·되돌리기·쪽 나뉨 점선), 나눠서(1080px 여러 장) 또는 한 장(아이폰 한도보다 길면 토막으로 그려 PNG 하나로 이어 붙임), 아이폰은 공유 창으로 사진 앱에 바로 저장, PNG·WebP, 테마 5개 다듬음(성좌 새 장식·스펙시트 여백), 외부 라이브러리 없이 직접 그림, 카메라 아이콘 새로. 4.8.0: 긴 방 가볍게 — 오래된 대화 숨기기(남길 최근 대화 턴 수)·화면 밖 메시지 그리기 생략(PC 합본에서 옮김, 접기·펼치기는 손을 떼고 멈췄을 때만·보던 자리 유지). 4.7.0: 라존데를 크랙 모델과 겹치는 모델만·크랙 순서·크랙 아이콘으로(양쪽 새 모델 자동), 울트라챗 등 새 모델 아이콘 '?'·모델 숨기기 창 중복 수정, 보낸 뒤·탭 다녀온 뒤 테마 풀림 수정, 미니사이드바 모델 그림 크기, 모델 버튼 자리 계정별(입력창 오른쪽·왼쪽·방 위쪽 바) 대응, 라존데 요청 줄이기(묶음 20개). 4.6.3: 미니사이드바 모델 버튼에 지금 모델 이미지 표시. 4.6.2: 10/13 크랙 개편 대응(모델 버튼이 전송 버튼 옆으로 이동 — 미니사이드바 모델 버튼을 켜면 원래 버튼은 숨김, 로어 버튼 자리), 라디오존데를 한 번에 받기(모델마다 따로 묻지 않음). 4.6.1: 최신 메시지 기준 초안 전송 확인, 완료·삭제 배지 부분 갱신, 대시보드 중복 DOM 교체 감소. 4.6.0: 9/30 크랙 개편 대응(분기 방 배지·전송 감지·초안 정리·캐릭터 채팅·유저노트 길게 눌러 선택), 긴 방·홈·방 이동 반복 작업과 메모리 누수 최적화, 라디오존데 복구(CDN 직접 조회·신규 모델 자동 추가·GM.xmlHttpRequest 호환)와 줄 간격 고정, 미니사이드바 문체 변경, 정보바 숫자 애니메이션, 전체화면·입력창 펼치기 SVG 아이콘. 허브 SVG 복원, 모델 맨 왼쪽 배치 및 전환 버튼 간격 수정. 미니사이드바 다크/라이트·소설/채팅 전환. 코드블록 자동 줄바꿈, 라이트 테마 코드·보조 글자 대비 수정, 테마 판별 통일, DOM·캐시·라디오존데 반복 처리 최적화. 모바일용 합본: 입력창 설정·초안 자동 저장·입력 글자수 카운터·우측 상단 펼치기 버튼, 상단바 접기, 빈 전송 방지, 엔딩 버튼 숨김, 와이드뷰, 글씨/이미지 크기, 썸네일 움짤 정지, 라디오존데 인라인, 대시보드 원본식 정보바/미니사이드바(게임 HUD·모바일 삽화·Wish RP Manager 바로가기 포함), 글자수·시간 배지·답변별 모델·실측 크래커, 메시지 길게 누르기 메뉴, 로그 캡처, 외부 테마 자동 공존
+// @version      4.12.15
+// @description  4.12.15: 방 상단 우측 메뉴 탐색 및 수동 연결. 4.12.14: 숨긴 상단바의 좌우 메뉴 연결 복구, 삽화 등 외부 버튼 오선택 방지. 4.12.13: 긴 방 스크롤·접기·화면 밖 렌더링 최적화, 출력 완료 위치 보정, 키보드·핀셋 부하 완화. 4.12.12: 사이트/방 상단바 수동 분리 · 제한된 탐색 · 여백 터치/스크롤 구분 · 방 이동 및 해제 원복. 4.12.11: 4.12.1 원본 집계 복귀 · GM 장부/출석 호환 유지 · 수동 선택 정리 · 자동 복구 및 진단 제거. 4.12.1: KST 자정 출석 재조회·선택형 자동 수령·복귀 확인·중복 방지·수동 대체. 4.12.0: 프로필 매니저 통합(키워드 검색·보관함·메모, 독립 ON/OFF, 공용 DOM 감시 재사용, 캐릭터 채팅 경로 지원). 4.11.4: 채팅목록 최근 대화순 정렬, 카드 전체 색 배경·테두리, 답변 완료 시 최근 대화 시각 반영. 4.11.2: 다른 버튼을 가리던 채팅목록 플로팅 버튼 제거, 톱니바퀴 설정 → 채팅 목록에서만 열기. 4.11.1: 답변 완성 때 자동 스크롤 막기(PC 상태 제어 방식), 전송·맨 아래 버튼 잠시 허용, 방 이동/해제 시 원복. 4.11.0: 모바일 채팅 한눈에 보기·검색·색·보관함 이동/정리·갈래 기록/지도, 40개씩 표시·보관함 지연 조회·닫을 때 읽기 중단. 4.10.0: 모바일 알림 탭(답변 완성·소리·요약 업데이트·크랙 새 알림·출석·설정 변경), 기존 통신 감시 재사용·추가 폴링 없음. 4.9.3: 크랙 모델 정보에 아르곤이 누락돼도 라디오존데 설정·조회 목록에 G4A 유지. 4.9.2: 라디오존데 아르곤(G4A) 추가, 최신 statistics 모델 목록 조회, 알려진 모델의 과거 실패 캐시 우선순위 수정. 4.9.1: 소설/채팅 전환을 새로고침 없이 바로(PC 합본과 같은 방식, 저장 실패 때는 되돌림), 로그 캡처 글 폭 넓힘(설정 '글 폭' 좁게·보통·넓게, 기본 480), 문단 앞 −·이름표 옆 × 로 빼고 + 로 되살리기, 미리보기·결과 화면이 상하좌우로 밀리거나 확대되던 것 잠금. 4.9.0: 로그 캡처 새로 짬 — 마지막 턴·최근 3턴·범위·유저 제외로 고르기, 미리보기가 곧 결과(문단·이름표 눌러 빼기·되돌리기·쪽 나뉨 점선), 나눠서(1080px 여러 장) 또는 한 장(아이폰 한도보다 길면 토막으로 그려 PNG 하나로 이어 붙임), 아이폰은 공유 창으로 사진 앱에 바로 저장, PNG·WebP, 테마 5개 다듬음(성좌 새 장식·스펙시트 여백), 외부 라이브러리 없이 직접 그림, 카메라 아이콘 새로. 4.8.0: 긴 방 가볍게 — 오래된 대화 숨기기(남길 최근 대화 턴 수)·화면 밖 메시지 그리기 생략(PC 합본에서 옮김, 접기·펼치기는 손을 떼고 멈췄을 때만·보던 자리 유지). 4.7.0: 라존데를 크랙 모델과 겹치는 모델만·크랙 순서·크랙 아이콘으로(양쪽 새 모델 자동), 울트라챗 등 새 모델 아이콘 '?'·모델 숨기기 창 중복 수정, 보낸 뒤·탭 다녀온 뒤 테마 풀림 수정, 미니사이드바 모델 그림 크기, 모델 버튼 자리 계정별(입력창 오른쪽·왼쪽·방 위쪽 바) 대응, 라존데 요청 줄이기(묶음 20개). 4.6.3: 미니사이드바 모델 버튼에 지금 모델 이미지 표시. 4.6.2: 10/13 크랙 개편 대응(모델 버튼이 전송 버튼 옆으로 이동 — 미니사이드바 모델 버튼을 켜면 원래 버튼은 숨김, 로어 버튼 자리), 라디오존데를 한 번에 받기(모델마다 따로 묻지 않음). 4.6.1: 최신 메시지 기준 초안 전송 확인, 완료·삭제 배지 부분 갱신, 대시보드 중복 DOM 교체 감소. 4.6.0: 9/30 크랙 개편 대응(분기 방 배지·전송 감지·초안 정리·캐릭터 채팅·유저노트 길게 눌러 선택), 긴 방·홈·방 이동 반복 작업과 메모리 누수 최적화, 라디오존데 복구(CDN 직접 조회·신규 모델 자동 추가·GM.xmlHttpRequest 호환)와 줄 간격 고정, 미니사이드바 문체 변경, 정보바 숫자 애니메이션, 전체화면·입력창 펼치기 SVG 아이콘. 허브 SVG 복원, 모델 맨 왼쪽 배치 및 전환 버튼 간격 수정. 미니사이드바 다크/라이트·소설/채팅 전환. 코드블록 자동 줄바꿈, 라이트 테마 코드·보조 글자 대비 수정, 테마 판별 통일, DOM·캐시·라디오존데 반복 처리 최적화. 모바일용 합본: 입력창 설정·초안 자동 저장·입력 글자수 카운터·우측 상단 펼치기 버튼, 상단바 접기, 빈 전송 방지, 엔딩 버튼 숨김, 와이드뷰, 글씨/이미지 크기, 썸네일 움짤 정지, 라디오존데 인라인, 대시보드 원본식 정보바/미니사이드바(게임 HUD·모바일 삽화·Wish RP Manager 바로가기 포함), 글자수·시간 배지·답변별 모델·실측 크래커, 메시지 길게 누르기 메뉴, 로그 캡처, 외부 테마 자동 공존
 // @author       Assistant
 // @downloadURL  (local experimental build)
 // @updateURL    (local experimental build)
@@ -41,7 +41,7 @@
 
 (() => {
     'use strict';
-    const VERSION = '4.12.12';
+    const VERSION = '4.12.15';
     const CMU_RUNTIME_ATTR = 'data-cmu-runtime-version';
     const CMU_RUNTIME_KEY = '__CRACK_MOBILE_UTILITY_RUNTIME__';
     const runtimeRoot = document.documentElement;
@@ -428,8 +428,6 @@
         resizeObserver: null,
         disposed: false,
     };
-    let cachedCmuMobileChatListToggle = null;
-    let cachedCmuRoomMenuToggle = null;
     let cachedCmuRoomPanel = null;
     let cmuRoomPanelStateObserver = null;
     let cmuRoomPanelObservedRoot = null;
@@ -7839,62 +7837,66 @@
     function isCmuEdgeOwnElement(el) {
         return !!el?.closest?.(`#${ID.panel}, #${ID.toolbarWrapper}, #${ID.leftMenuZone}, #${ID.rightMenuZone}, #${ID.menuSwipeZone}, #${ID.toast}, #${ID.dashboard}, #${ID.dashboardSidebar}, #chud-info-menu, #chud-side-menu, #igx-live-popup`);
     }
-    function scoreCmuMobileChatListToggle(button) {
-        if (!(button instanceof HTMLElement) || !isCmuEdgeMenuViewport())
-            return -1;
-        if (isCmuEdgeOwnElement(button))
-            return -1;
-        if (button.closest?.('[role="dialog"], [data-radix-popper-content-wrapper]'))
-            return -1;
-        const rect = cmuEdgeRect(button);
-        if (!rect)
-            return -1;
-        if (rect.width < 24 || rect.width > 64 || rect.height < 24 || rect.height > 64)
-            return -1;
-        if (rect.left > 150 || rect.top > 120)
-            return -1;
-        const svg = button.querySelector?.('svg');
-        if (!svg)
-            return -1;
-        const classes = `${String(button.className || '')} ${String(button.parentElement?.className || '')}`;
-        const text = cmuEdgeText(button);
-        const pathText = [...button.querySelectorAll('path')]
-            .map(path => String(path.getAttribute('d') || ''))
-            .join(' ')
-            .replace(/\s+/g, ' ');
-        let score = 0;
-        if (classes.includes('md:hidden'))
-            score += 9;
-        if (classes.includes('size-10'))
-            score += 4;
-        if (classes.includes('inline-flex') || classes.includes('items-center'))
-            score += 2;
-        if (!text)
-            score += 1;
-        if (rect.left <= 92 && rect.top <= 92)
-            score += 7;
-        if (rect.left <= 140)
-            score += 2;
-        if (pathText.includes('M21 6.4') || pathText.includes('M3 19.4h18') || pathText.includes('M4 6h16'))
-            score += 14;
-        if (/에피소드|보관함|채팅/.test(String(button.getAttribute('aria-label') || button.title || '')))
-            score += 4;
-        return score;
+    // Use the native navigation row even when our own CSS hides it.
+    // A button's screen position alone is never permission to click it.
+    function cmuNativeMenuScore(button, side) {
+        if (!(button instanceof HTMLElement) || !button.isConnected ||
+            button.matches(':disabled,[aria-disabled="true"]') || isCmuEdgeOwnElement(button) ||
+            button.closest(CMU_HEADER_EXCLUDE + ',[id^="csp-"],[id^="rpcm-"],[id^="lore-inj-"],[id^="cawf-"],[id^="cpb-"],[id^="cmu-"],[id^="chud-"],[inert],[hidden]')) return -1;
+        const label = [button.getAttribute('aria-label'),button.title,button.getAttribute('data-testid'),button.textContent].filter(Boolean).join(' ').trim();
+        if (/삽화|일러스트|이미지|배경|그림|로어|모델|scene.?painter|illustrat|image|model|뒤로|닫기|close|로그아웃/i.test(label) ||
+            button.querySelector('img[src*="model-icon"]')) return -1;
+        const row = button.closest('[data-cmu-nav-kind],'+CMU_HEADER_ROOM+','+CMU_HEADER_SITE+',header,[role="banner"],.h-12.justify-between');
+        const left = side === 'left';
+        const namedLeft = /채팅\s*목록|대화\s*목록|에피소드\s*(목록|리스트)|chat[-_ ]?list|episode[-_ ]?list|left[-_ ]?(sidebar|menu)/i.test(label);
+        const namedRight = /채팅방\s*(설정|메뉴|정보)|채팅\s*설정|우측\s*메뉴|(?:room|chat)[-_ ]?(menu|settings|info)|right[-_ ]?(sidebar|menu)/i.test(label);
+        const roomIcon = cmuHasRoomMenuGlyph(button);
+        const listIcon = !!button.querySelector('svg path[d^="M21 6.4"],svg path[d^="M3 19.4h18"],svg path[d^="M4 6h16"]');
+        if (left ? (namedRight || roomIcon) : (namedLeft || listIcon)) return -1;
+        const named = left ? namedLeft : namedRight, glyph = left ? listIcon : roomIcon;
+        if (!row && (!button.closest('main') || !(named || glyph))) return -1;
+        const roomRow = row?.matches('[data-cmu-nav-kind="room"],'+CMU_HEADER_ROOM+',main header,main .h-12.justify-between');
+        const mobile = button.classList.contains('md:hidden') || button.parentElement?.classList.contains('md:hidden');
+        // Legacy unlabeled chat list uses a mobile-only square hamburger control.
+        const legacy = left && roomRow && mobile && button.classList.contains('size-10') &&
+            !label && !!button.querySelector('svg') && !button.matches('[aria-haspopup],a');
+        if (!named && !glyph && !legacy) return -1;
+        const hiddenByUs = row?.hasAttribute('data-cmu-nav-kind') && cmuHeaderEnabled();
+        const r = hiddenByUs ? button.getBoundingClientRect() : cmuEdgeRect(button);
+        if (!r || r.width<12 || r.height<12 || r.width>120 || r.height>80) return -1;
+        const vw = window.innerWidth || document.documentElement.clientWidth;
+        const x = r.left + r.width/2;
+        if (x<0 || x>vw || (left ? x>vw/2 : x<vw/2)) return -1;
+        if (!hiddenByUs && (r.top < -10 || r.top > 180)) return -1;
+        if (legacy && !named && !glyph && x>80) return -1;
+        return (named?50:0)+(glyph?35:0)+(roomRow?12:0)+(mobile?2:0);
+    }
+    function cmuNativeMenuButton(side) {
+        if (!isChatRoomPath() || (side==='left' && !isCmuEdgeMenuViewport())) return null;
+        const rows = document.querySelectorAll('[data-cmu-nav-kind],'+CMU_HEADER_ROOM+','+CMU_HEADER_SITE+',header,[role="banner"],main .h-12.justify-between');
+        const seen = new Set();
+        let best = null, score = -1, tied = false;
+        function consider(b) {
+            if (!b || seen.has(b)) return;
+            seen.add(b);
+            const n = cmuNativeMenuScore(b,side);
+            if (n<0) return;
+            if (n>score) { best=b; score=n; tied=false; }
+            else if (n===score) tied=true;
+        }
+        for (const row of rows) {
+            if (row.closest(CMU_HEADER_EXCLUDE)) continue;
+            for (const b of row.querySelectorAll('button,[role="button"]')) consider(b);
+        }
+        if (!best) {
+            const main = document.querySelector('main');
+            if (main) for (const el of main.querySelectorAll('svg path[d^="M11 11h2v2h-2"],svg path[d^="M21 6.4"],svg path[d^="M3 19.4h18"],svg path[d^="M4 6h16"],button[aria-label],button[title],[role="button"][aria-label]'))
+                consider(el.closest('button,[role="button"]'));
+        }
+        return tied ? null : best;
     }
     function findCmuMobileChatListToggle() {
-        if (cachedCmuMobileChatListToggle?.isConnected && scoreCmuMobileChatListToggle(cachedCmuMobileChatListToggle) >= 12)
-            return cachedCmuMobileChatListToggle;
-        let best = null;
-        let bestScore = -1;
-        document.querySelectorAll('button, [role="button"]').forEach(button => {
-            const score = scoreCmuMobileChatListToggle(button);
-            if (score > bestScore) {
-                best = button;
-                bestScore = score;
-            }
-        });
-        cachedCmuMobileChatListToggle = bestScore >= 12 ? best : null;
-        return cachedCmuMobileChatListToggle;
+        return cmuNativeMenuButton('left');
     }
     function getCmuMobileChatListPopover() {
         if (!isCmuEdgeMenuViewport())
@@ -7964,7 +7966,7 @@
         return ok;
     }
     function scoreCmuRoomPanel(panel) {
-        if (!(panel instanceof HTMLElement) || !isChatRoomPath())
+        if (!(panel instanceof HTMLElement) || !isChatRoomPath() || panel.closest('[data-message-group-id],[id^="csp-"],[id^="rpcm-"],[id^="cmu-"],[id^="chud-"]'))
             return -1;
         if (isCmuEdgeOwnElement(panel))
             return -1;
@@ -8039,65 +8041,79 @@
         const vw = window.innerWidth || document.documentElement.clientWidth || 0;
         return rect.width > 120 && rect.left < vw - 100;
     }
-    function scoreCmuRoomMenuToggle(button) {
-        if (!(button instanceof HTMLElement) || !isChatRoomPath())
-            return -1;
-        if (isCmuEdgeOwnElement(button))
-            return -1;
-        if (button.closest?.('[data-testid="virtuoso-scroller"], [role="dialog"], [data-radix-popper-content-wrapper]'))
-            return -1;
-        const rect = cmuEdgeRect(button);
-        if (!rect)
-            return -1;
-        const vw = window.innerWidth || document.documentElement.clientWidth || 0;
-        const hasRoomMenuGlyph = cmuHasRoomMenuGlyph(button);
-        if (rect.width < 20 || rect.width > 64 || rect.height < 20 || rect.height > 64)
-            return -1;
-        if ((rect.top < -90 || rect.top > 140 || rect.right < vw - 160) && !hasRoomMenuGlyph)
-            return -1;
-        const classes = String(button.className || '');
-        const text = cmuEdgeText(button);
-        const label = `${button.getAttribute('aria-label') || ''} ${button.title || ''}`;
-        const parentText = cmuEdgeText(button.parentElement || button).slice(0, 180);
-        let score = 0;
-        if (classes.includes('inline-flex') || classes.includes('items-center'))
-            score += 2;
-        if (classes.includes('justify-center'))
-            score += 1;
-        if (!text)
-            score += 2;
-        if (rect.right > vw - 16)
-            score += 4;
-        if (rect.right > vw - 70)
-            score += 3;
-        if (button.querySelector('svg'))
-            score += 2;
-        if (/채팅방|설정|메뉴|보관함/.test(label))
-            score += 4;
-        if (parentText.includes('채팅방 설정'))
-            score += 5;
-        if (parentText.includes('프로챗') || parentText.includes('하이퍼챗') || parentText.includes('슈퍼챗') || parentText.includes('파워챗') || parentText.includes('페이블챗'))
-            score += 3;
-        if (hasRoomMenuGlyph)
-            score += 14;
-        if (button.querySelector('img[src*="model-icon"]'))
-            score -= 8;
-        return score;
+    // Only inspect controls belonging to the room bar. Never guess from the last button on the page.
+    function cmuRightRow() {
+        return CMU_HEADER.room?.isConnected ? CMU_HEADER.room : cmuFindRoomHeader(CMU_HEADER.site);
+    }
+    function cmuRightCandidate(b,row) {
+        if (!b?.isConnected || !row?.contains(b) || isCmuEdgeOwnElement(b) ||
+            b.matches(':disabled,[aria-disabled="true"],a') ||
+            b.closest(CMU_HEADER_EXCLUDE+',[inert],[hidden],[id^="csp-"],[id^="rpcm-"],[id^="lore-inj-"],[id^="cpb-"],[id^="cawf-"]') ||
+            b.querySelector('img[src*="model-icon"]')) return null;
+        const label=[b.getAttribute('aria-label'),b.title,b.getAttribute('data-testid'),b.textContent].filter(Boolean).join(' ').trim();
+        if (/삽화|이미지|로어|모델|삭제|신고|공유|목록|뒤로|나가기|로그아웃|닫기|그림|배경|painter|model|image|delete|share|close|back|logout/i.test(label)) return null;
+        const r=b.getBoundingClientRect(), rr=row.getBoundingClientRect();
+        const x=r.left+r.width/2;
+        if (r.width<10 || r.height<10 || x<rr.left+rr.width*.5 || x>rr.right+1 || x>window.innerWidth+1) return null;
+        const paths=Array.from(b.querySelectorAll('svg path'),p=>p.getAttribute('d')||'').join(' ').replace(/[,\s]+/g,' ').trim();
+        const icon=paths.replace(/ /g,'');
+        const known=cmuHasRoomMenuGlyph(b) || /M1111h2v2h-2/i.test(icon) || /M216\.4|M319\.4h18|M46h16/i.test(icon);
+        const menu=/메뉴|채팅방\s*(설정|정보)|사이드바|더\s*보기|sidebar|menu|room[-_ ]?(settings|info)|more[-_ ]?(options|actions)/i.test(label);
+        const aligned=rr.right-x<=62;
+        const dots=b.querySelectorAll('svg circle').length===3 || b.querySelectorAll('svg line').length===3;
+        const score=known?50:menu?40:aligned && dots?30:aligned && /설정|settings/i.test(label)?20:0;
+        return {b,score,icon};
+    }
+    var cmuRightLearned, cmuRightPrompt;
+    function cmuRightLookup() {
+        const row=cmuRightRow();
+        if (!row) return null;
+        let saved='';
+        try { saved=sessionStorage.getItem('cmu.rightMenuIcon.v15')||''; } catch (_) {}
+        const items=Array.from(row.querySelectorAll('button,[role="button"]'),b=>cmuRightCandidate(b,row)).filter(Boolean);
+        const direct=items.find(c=>c.b===cmuRightLearned?.b && c.icon===cmuRightLearned.icon);
+        if (direct) return direct.b;
+        const savedItems=saved ? items.filter(c=>c.icon===saved) : [];
+        if (savedItems.length===1) return savedItems[0].b;
+        const ranked=items.filter(c=>c.score).sort((a,b)=>b.score-a.score);
+        return ranked.length && ranked[0].score!==ranked[1]?.score ? ranked[0].b : null;
     }
     function findCmuRoomMenuToggle() {
-        if (cachedCmuRoomMenuToggle?.isConnected && scoreCmuRoomMenuToggle(cachedCmuRoomMenuToggle) >= 6)
-            return cachedCmuRoomMenuToggle;
-        let best = null;
-        let bestScore = -1;
-        document.querySelectorAll('button, [role="button"]').forEach(button => {
-            const score = scoreCmuRoomMenuToggle(button);
-            if (score > bestScore) {
-                best = button;
-                bestScore = score;
-            }
-        });
-        cachedCmuRoomMenuToggle = bestScore >= 6 ? best : null;
-        return cachedCmuRoomMenuToggle;
+        return cmuRightLookup() || cmuNativeMenuButton('right');
+    }
+    function cmuOfferRightLink() {
+        const row=cmuRightRow();
+        if (!row) { showToast('방 상단바를 찾지 못했어'); return; }
+        if (cmuHeaderEnabled()) {
+            markGlobalHeader(true);
+            cmuSyncHeaderOffset();
+            document.documentElement.classList.add('cmu-room-reveal');
+            clearTimeout(CMU_HEADER.roomTimer);
+            CMU_HEADER.roomTimer=setTimeout(cmuCloseRoomMenu,12000);
+        }
+        cmuRightPrompt?.();
+        const path=location.pathname;
+        const stop=()=>{clearTimeout(timer);document.removeEventListener('click',pick,true);cmuRightPrompt=null;};
+        const pick=e=>{
+            if (!e.isTrusted || path!==location.pathname) return;
+            const b=e.target?.closest?.('button,[role="button"]');
+            const item=cmuRightCandidate(b,row);
+            if (!item || isCmuRoomPanelOpen()) return;
+            stop();
+            setTimeout(()=>{
+                if (path!==location.pathname || !isCmuRoomPanelOpen()) return;
+                cmuRightLearned={b,icon:item.icon};
+                try {
+                    if (item.icon && item.icon.length<4096) sessionStorage.setItem('cmu.rightMenuIcon.v15',item.icon);
+                    else sessionStorage.removeItem('cmu.rightMenuIcon.v15');
+                } catch (_) {}
+                showToast('우측 메뉴 연결 완료');
+            },550);
+        };
+        const timer=setTimeout(stop,12000);
+        cmuRightPrompt=stop;
+        document.addEventListener('click',pick,true);
+        showToast('상단에서 방 메뉴를 한 번 눌러줘');
     }
     function clickCmuRightRoomMenuButton() {
         if (!isCmuEdgeMenuViewport())
@@ -8112,11 +8128,17 @@
         }
         const toggle = findCmuRoomMenuToggle();
         if (!toggle) {
-            showToast('우측 메뉴 버튼 못 찾음');
+            cmuOfferRightLink();
             return false;
         }
+        const path=location.pathname;
         const ok = fireClickSequence(toggle);
         scheduleCmuEdgeMenuStateSync();
+        setTimeout(()=>{
+            if (path===location.pathname && !document.hidden && isCmuEdgeMenuViewport() && !isCmuRoomPanelOpen()
+                && !cmuMenuSwipeModalOpen() && !document.documentElement.classList.contains('cmu-mobile-chat-list-open'))
+                cmuOfferRightLink();
+        },750);
         return ok;
     }
     function syncCmuRightRoomMenuOpenState() {
@@ -14633,7 +14655,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         const meta = ((Array.isArray(entry) || typeof entry?.length === 'number') && entry[0] === 'event') ? (entry[2] || {}) : (entry || {});
         const eventChatId = String(meta.chat_id || meta.episode_id || '');
         // Preserve the currently read line through the final response DOM replacement.
-        cmuScrollLockOnGenerateDone(eventChatId);
+        try { cmuScrollLockOnGenerateDone(eventChatId); } catch (_) {}
         finishDashboardGenerationSession({ chatId: eventChatId, forceFull: isGenerateDoneReroll(entry) });
         try {
             cmiRecordGenerateDone(entry);
@@ -18741,7 +18763,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     // 화면 밖 그리기 생략: 처음 본 지 1.2초 지나 자리 잡은 펼쳐진 묶음에만 content-visibility:auto(새로 붙은 묶음은 0.1~0.2초 뒤 조금 커져서,
     //   그 전에 걸면 위로 올릴 때 커진 만큼 튄다 — PC 실측). 방에 들어온 직후 1.5초는 걸지 않는다(크랙의 첫 '맨 아래로'가 중간에 멈춤).
     // var(초기값 없이): 시작 중 applyState가 이 줄보다 먼저 불려도 안전하고, 여기 와서 상태를 지우지도 않게
-    // 4.11.1: PC 베이스의 stick-to-bottom 상태 제어. 위치 되돌리기/프레임 루프/네트워크 요청 없음.
+    // 4.12.13: 사용자 스크롤 기준점과 완료 직후의 제한된 보정.
     var CMU_SCROLL_LOCK;
     function cmuScrollLockState() {
         return CMU_SCROLL_LOCK || (CMU_SCROLL_LOCK = { sc: null, room: '', freeUntil: 0, probeAt: 0, patch: null, settleFrame: 0, snapshot: null, gestureAt: 0, fixingUntil: 0, userScrollAt: 0, rememberFrame: 0 });
@@ -18749,6 +18771,8 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     function cmuScrollLockWanted() { return shouldRun() && isChatRoomPath() && settings.scrollLock === true; }
     function cmuScrollLockFree(ms = 2500) {
         const s = cmuScrollLockState();
+        cmuStopSettle(s);
+        s.userScrollAt = 0;
         s.freeUntil = Math.max(s.freeUntil, performance.now() + ms);
         if (s.rememberFrame) { cancelAnimationFrame(s.rememberFrame); s.rememberFrame = 0; }
         s.snapshot = null; // A deliberate send/bottom jump must never restore an older reading position.
@@ -18756,97 +18780,128 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     // Save the user's reading anchor WHILE they scroll, not after the generate-done
     // notification. The page may already have jumped by the time that fires.
     function cmuScrollLockNearBottom(sc) {
+        return cmuBottomDistance(sc) < 65;
+    }
+    function cmuBottomDistance(sc) {
+        // Only the actual scroll container determines the scrollTop convention.
+        return sc.scrollTop < 0 || getComputedStyle(sc).flexDirection === 'column-reverse'
+            ? Math.abs(sc.scrollTop) : Math.max(0,sc.scrollHeight-sc.clientHeight-sc.scrollTop);
+    }
+    function cmuVisibleGroup(sc, sr, inset, previous) {
         const list = CMU_FOLD?.list;
-        if (list && getComputedStyle(list).flexDirection === 'column-reverse')
-            return Math.abs(sc.scrollTop) < 65;
-        return sc.scrollHeight - sc.scrollTop - sc.clientHeight < 65;
+        if (!list || !sc.contains(list)) return null;
+        const visible = g => {
+            if (!g || g.parentElement !== list || !g.hasAttribute('data-message-group-id') || g.hasAttribute('data-cmu-fold')) return false;
+            const r = g.getBoundingClientRect();
+            return r.height > 0 && r.top < sr.bottom-inset && r.bottom > sr.top+inset;
+        };
+        if (visible(previous)) return previous;
+        const x = (sr.left+sr.right)/2;
+        for (const ratio of [.65,.35]) {
+            const g = document.elementFromPoint(x,sr.top+sr.height*ratio)?.closest('[data-message-group-id]');
+            if (visible(g)) return g;
+        }
+        for (const g of CMU_FOLD.inView || []) if (visible(g)) return g;
+        for (const g of list.children) if (visible(g)) return g;
+        return null;
     }
     function cmuScrollLockRemember() {
         const s = cmuScrollLockState(), sc = s.sc;
         if (!cmuScrollLockWanted() || !sc?.isConnected || performance.now() < s.freeUntil ||
-            performance.now() < s.fixingUntil) return;
+            s.restore || s.room !== getChatId()) return;
         if (cmuScrollLockNearBottom(sc)) { s.snapshot = null; return; }
         const sr = sc.getBoundingClientRect();
-        const groups = sc.querySelectorAll('[data-message-group-id]');
-        let anchor = null;
-        for (const group of groups) {
-            if (group.hasAttribute('data-cmu-fold')) continue;
-            const r = group.getBoundingClientRect();
-            if (r.height > 5 && r.top < sr.bottom - 30 && r.bottom > sr.top + 30) {
-                anchor = group;
-                break;
-            }
-        }
+        const anchor = cmuVisibleGroup(sc,sr,30,s.snapshot?.node);
         if (!anchor) return;
         s.snapshot = { room: s.room, node: anchor,
             id: anchor.getAttribute('data-message-group-id'),
-            y: anchor.getBoundingClientRect().top, top: sc.scrollTop,
+            y: anchor.getBoundingClientRect().top - sr.top, top: sc.scrollTop, width: sc.clientWidth,
             at: performance.now() };
     }
     // Record the *painted* position, after the browser has applied touch movement.
     // Touchmove handlers run before the native scroll offset is updated.
     function cmuScrollLockQueueRemember() {
         const s = cmuScrollLockState();
-        if (s.rememberFrame) return;
+        if (!s.sc || s.restore || s.rememberFrame) return;
         s.rememberFrame = requestAnimationFrame(() => {
             s.rememberFrame = 0;
             cmuScrollLockRemember();
         });
     }
-    function cmuScrollLockGesture() {
+    function cmuStopSettle(s) {
+        if (s.settleFrame) cancelAnimationFrame(s.settleFrame);
+        clearTimeout(s.endTimer);
+        s.settleFrame = s.endTimer = 0;
+        s.restore = null;
+    }
+    function cmuScrollLockGesture(event) {
         const s = cmuScrollLockState();
+        if (!s.sc) return;
+        cmuStopSettle(s);
         s.gestureAt = performance.now();
-        s.userScrollAt = s.gestureAt;
-        // A new physical gesture supersedes any old post-generation restore.
-        if (s.settleFrame) { cancelAnimationFrame(s.settleFrame); s.settleFrame = 0; }
-        s.fixingUntil = 0;
+        if (event?.type === 'wheel') {
+            s.freeUntil = 0;
+            s.userScrollAt = s.gestureAt;
+        }
     }
     function cmuScrollLockOnUserScroll() {
         const s = cmuScrollLockState();
-        if (CMU_FOLD?.touching || performance.now() - s.gestureAt < 8000) {
-            s.userScrollAt = performance.now();
+        if (!s.sc) return;
+        if (s.restore) { s.restore(); return; }
+        const now = performance.now();
+        if (!CMU_FOLD?.touching && !s.userScrollAt) return;
+        if (CMU_FOLD?.touching || (s.userScrollAt && now-s.userScrollAt < 135)) {
+            s.userScrollAt = now;
             cmuScrollLockQueueRemember();
         }
     }
     function cmuScrollLockOnTouchMove() {
         const s = cmuScrollLockState();
-        s.gestureAt = performance.now();
-        s.userScrollAt = s.gestureAt;
+        if (!s.sc) return;
+        s.freeUntil = 0;
+        s.userScrollAt = s.gestureAt = performance.now();
         cmuScrollLockQueueRemember();
     }
     function cmuScrollLockOnGenerateDone(eventChatId = '') {
-        if (!cmuScrollLockWanted()) return;
+        if (!cmuScrollLockWanted() || document.hidden || LOG_CAPTURE.active) return;
         const s = cmuScrollLockState(), sc = s.sc, snap = s.snapshot;
         if (!sc?.isConnected || !snap || s.room !== snap.room || s.room !== getChatId()) return;
         if (eventChatId && eventChatId !== s.room) return;
-        if (CMU_FOLD?.touching || performance.now() < s.freeUntil) return;
-        // Never pull the view back to an anchor recorded long before the user's last reading position.
-        // This is a safety gate: a missed jump is better than an artificial jump upwards.
-        if (performance.now() - snap.at > 1600) return;
-        // If the viewport already moved substantially, never pull the user
-        // backwards using an outdated anchor. Prefer a missed lock to a hijack.
-        if (Math.abs(sc.scrollTop - snap.top) > 100) return;
-        const room = s.room, started = performance.now(), gestureAt = s.gestureAt;
-        const restore = () => {
+        if (CMU_FOLD?.touching || performance.now() < s.freeUntil || sc.clientWidth !== snap.width) return;
+        if (s.userScrollAt && performance.now()-s.userScrollAt < 100 && !cmuScrollLockNearBottom(sc)) return;
+        if (performance.now()-snap.at > 120000) return;
+        cmuStopSettle(s);
+        const start = performance.now();
+        let corrections = 0;
+        const run = () => {
             s.settleFrame = 0;
-            if (!cmuScrollLockWanted() || !sc.isConnected || s.sc !== sc || s.room !== room ||
-                s.snapshot !== snap || CMU_FOLD?.touching || s.gestureAt !== gestureAt || performance.now() < s.freeUntil) return;
-            if (performance.now() - started > 450) return;
+            if (s.restore !== queue) return;
+            if (document.hidden || !sc.isConnected || s.sc !== sc || s.snapshot !== snap ||
+                !cmuScrollLockWanted() || LOG_CAPTURE.active || s.room !== getChatId() ||
+                CMU_FOLD?.touching || sc.clientWidth !== snap.width || performance.now()-start > 950)
+                return cmuStopSettle(s);
             let anchor = snap.node;
-            if (!anchor?.isConnected && snap.id) {
-                anchor = Array.from(sc.querySelectorAll('[data-message-group-id]'))
-                    .find(n => n.getAttribute('data-message-group-id') === snap.id);
+            if (!sc.contains(anchor) && snap.id) {
+                anchor = sc.querySelector('[data-message-group-id="' + CSS.escape(snap.id) + '"]');
+                if (anchor) snap.node = anchor;
             }
-            s.fixingUntil = performance.now() + 80;
-            if (anchor?.isConnected && !anchor.hasAttribute('data-cmu-fold')) {
-                const dy = anchor.getBoundingClientRect().top - snap.y;
-                if (Math.abs(dy) >= 1 && Math.abs(dy) <= 85) sc.scrollTop += dy;
-                else if (Math.abs(dy) > 85) return;
-            } // Lost anchors are not restored from a stale absolute scrollTop.
-            s.settleFrame = requestAnimationFrame(restore);
+            if (!anchor || !sc.contains(anchor) || anchor.hasAttribute('data-cmu-fold') ||
+                anchor.getAttribute('data-message-group-id') !== snap.id) return;
+            const rect = anchor.getBoundingClientRect();
+            const dy = rect.top-sc.getBoundingClientRect().top-snap.y;
+            if (!rect.height || Math.abs(dy)<1 || snap.y+rect.height<=0) return;
+            // Large corrections only for a jump towards the latest message.
+            if (dy>85 && !cmuScrollLockNearBottom(sc)) return;
+            if (++corrections>8) return cmuStopSettle(s);
+            sc.scrollTo({top:sc.scrollTop+dy,behavior:'instant'});
         };
-        if (s.settleFrame) cancelAnimationFrame(s.settleFrame);
-        s.settleFrame = requestAnimationFrame(restore);
+        function queue() {
+            if (s.restore === queue && !s.settleFrame) s.settleFrame = requestAnimationFrame(run);
+        }
+        s.userScrollAt = 0;
+        s.restore = queue;
+        queue();
+        s.endTimer = setTimeout(() => { if (s.restore === queue) cmuStopSettle(s); }, 960);
     }
     function cmuScrollLockRestore() {
         const s = cmuScrollLockState(), p = s.patch;
@@ -18862,6 +18917,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     function cmuScrollLockDetach() {
         cmuScrollLockRestore();
         const s = cmuScrollLockState();
+        cmuStopSettle(s);
         if (s.settleFrame) { cancelAnimationFrame(s.settleFrame); s.settleFrame = 0; }
         if (s.rememberFrame) { cancelAnimationFrame(s.rememberFrame); s.rememberFrame = 0; }
         s.sc = null; s.room = ''; s.probeAt = 0; s.freeUntil = 0; s.snapshot = null; s.gestureAt = 0; s.fixingUntil = 0; s.userScrollAt = 0;
@@ -18924,6 +18980,8 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         if (nativeChatButton || send || (down && button.closest('main'))) cmuScrollLockFree();
     }
     function cmuScrollLockKey(event) {
+        if (event.isTrusted && cmuScrollLockWanted() && /^(ArrowUp|ArrowDown|PageUp|PageDown|End|Home| )$/.test(event.key)
+            && !event.target?.closest?.('textarea,input,[contenteditable="true"]')) cmuScrollLockFree(350);
         if (!event.isTrusted || !cmuScrollLockWanted() || event.key !== 'Enter' || event.shiftKey || event.ctrlKey || event.altKey || event.metaKey || event.isComposing || event.keyCode === 229) return;
         const editor = event.target?.closest?.('textarea,[contenteditable="true"]');
         if (editor && isChatInputElement(editor)) cmuScrollLockFree();
@@ -18946,7 +19004,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     }
     function cmuFoldOnScroll() { cmuScrollLockOnUserScroll(); cmuFoldSoon(220); }
     function cmuFoldOnTouchStart() { cmuScrollLockGesture(); cmuFoldState().touching = true; }
-    function cmuFoldOnTouchEnd() { cmuFoldState().touching = false; cmuScrollLockQueueRemember(); cmuFoldSoon(220); }
+    function cmuFoldOnTouchEnd() { cmuFoldState().touching = false; if (cmuScrollLockState().userScrollAt && performance.now()-cmuScrollLockState().userScrollAt < 200) cmuScrollLockQueueRemember(); cmuFoldSoon(220); }
     function cmuFoldSoon(ms = 220) {
         const st = cmuFoldState();
         clearTimeout(st.idleT);
@@ -18967,7 +19025,20 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         st.list = list;
         st.sc = sc;
         st.reading = false;
-        if (!st.mo) st.mo = new MutationObserver(() => { cmuFoldSoon(300); cmuCvSoon(); });
+        st.dirty = true;
+        st.roles = new WeakMap();
+        st.sig = '';
+        if (!st.mo) st.mo = new MutationObserver(records => {
+            CMU_SCROLL_LOCK?.restore?.();
+            st.dirty = true;
+            if (st.io) for (const record of records) {
+                for (const el of record.removedNodes) if (el.nodeType===1) {
+                    st.io.unobserve(el); st.inView.delete(el);
+                }
+                for (const el of record.addedNodes) if (el.nodeType===1 && el.parentElement===st.list) cmuWatchGroup(st,el);
+            }
+            cmuFoldSoon(300); cmuCvSoon();
+        });
         st.mo.observe(list, { childList: true });
         sc.addEventListener('wheel', cmuScrollLockGesture, { passive: true });
         sc.addEventListener('scroll', cmuFoldOnScroll, { passive: true });
@@ -18982,6 +19053,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         cmuScrollLockDetach();
         const st = cmuFoldState();
         st.mo?.disconnect();
+        cmuStopVisible(st);
         clearTimeout(st.idleT);
         if (st.sc) {
             st.sc.removeEventListener('wheel', cmuScrollLockGesture);
@@ -19000,19 +19072,13 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     function cmuUnfoldAll() {
         const st = cmuFoldState();
         st.list?.querySelectorAll(':scope > [data-cmu-fold]').forEach(el => el.removeAttribute('data-cmu-fold'));
-        st.count = 0;
+        st.count = 0; st.dirty = true;
     }
     // 보던 자리 지키기: 화면에 보이는 묶음 하나(최신 쪽부터)의 위치를 재고, fn()으로 접기·펼치기를 바꾼 뒤 그만큼 되돌린다
     function cmuKeepView(fn) {
         const { sc, list } = cmuFoldState();
         if (!sc || !list?.isConnected) return fn();
-        const sr = sc.getBoundingClientRect();
-        let ref = null;
-        for (const c of list.children) {
-            if (!c.hasAttribute('data-message-group-id') || c.hasAttribute('data-cmu-fold')) continue;
-            const r = c.getBoundingClientRect();
-            if (r.height > 0 && r.top < sr.bottom && r.bottom > sr.top) { ref = c; break; }
-        }
+        const ref = cmuVisibleGroup(sc, sc.getBoundingClientRect(), 0, CMU_SCROLL_LOCK?.snapshot?.node);
         const y = ref ? ref.getBoundingClientRect().top : 0;
         const out = fn();
         if (ref?.isConnected && !ref.hasAttribute('data-cmu-fold')) {
@@ -19028,10 +19094,18 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         const keep = cmuFoldKeep();
         const want = !!settings.foldOldTurns && !st.reading && !LOG_CAPTURE.active;
         const groups = Array.from(st.list.children).filter(c => c.hasAttribute('data-message-group-id'));
-        const anyUser = groups.some(isUserGroupByDom);
+        const flags = groups.map((g,i) => {
+            const id = g.getAttribute('data-message-group-id');
+            const old = st.roles.get(g);
+            if (i>=4 && old && old.id===id && old.child===g.firstElementChild) return old.user;
+            const user = isUserGroupByDom(g);
+            st.roles.set(g,{id,child:g.firstElementChild,user});
+            return user;
+        });
+        const anyUser = flags.includes(true);
         let turn = 0, prevUser = true, prevAI = false, changed = false, gap = false, foldedSeen = false, count = 0;
         groups.forEach((group, i) => {
-            const user = anyUser && isUserGroupByDom(group);
+            const user = flags[i];
             if (anyUser ? (prevUser || (!user && prevAI)) : i % 2 === 0) turn++;
             prevUser = user;
             prevAI = !user;
@@ -19051,9 +19125,15 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         st.idleT = 0;
         if (!cmuFoldWanted() || !cmuFoldAttach()) return;
         if (st.touching) return; // 손을 뗄 때 다시 온다
-        const sc = st.sc, view = sc.clientHeight || 1, top = sc.scrollTop, toBottom = sc.scrollHeight - top - view;
+        if (!settings.foldOldTurns) { cmuRsSync(); return; }
+        if (CMU_SCROLL_LOCK?.restore) { cmuFoldSoon(350); return; }
+        const sc = st.sc, view = sc.clientHeight || 1, toBottom = cmuBottomDistance(sc);
+        const top = sc.scrollHeight - view - toBottom;
         if (!st.reading && st.count > 0 && top < view * 0.6) st.reading = true; // 보이는 것의 맨 위까지 올라와 멈춤 → 다 펼침
         else if (st.reading && toBottom < view * 0.5) st.reading = false; // 맨 아래로 돌아와 멈춤 → 다시 접기
+        const mode = [st.reading,LOG_CAPTURE.active,toBottom < view*1.5,cmuFoldKeep()].join('|');
+        if (!st.dirty && st.mode === mode) { cmuRsSync(); return; }
+        st.mode = mode; st.dirty = false;
         let result = { changed: false, gap: false };
         cmuKeepView(() => {
             result = cmuFoldApply(toBottom < view * 1.5);
@@ -19080,14 +19160,46 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         const sig = [settings.foldOldTurns, cmuFoldKeep(), settings.renderSkip, attached && st.list ? 1 : 0].join('|') + ':' + location.pathname;
         if (sig === st.sig) return;
         st.sig = sig;
+        st.dirty = true;
+        if (!settings.foldOldTurns) st.reading = false;
         if (!settings.foldOldTurns && st.count) cmuKeepView(() => cmuUnfoldAll());
         cmuFoldSoon(150);
         cmuRsSync();
     }
+    function cmuStopVisible(st) {
+        st.io?.disconnect(); st.io = null;
+        st.inView?.clear();
+        if (st.cvRaf) cancelAnimationFrame(st.cvRaf);
+        clearTimeout(st.cvLater); clearTimeout(st.rsT);
+        st.cvLater = st.rsT = st.cvRaf = 0;
+        st.cvSeen = new WeakMap();
+    }
+    function cmuWatchGroup(st, el) {
+        if (!el.hasAttribute('data-message-group-id')) return;
+        st.cvSeen.set(el,Date.now());
+        st.io.observe(el);
+    }
     function cmuRsSync() {
         const st = cmuFoldState();
         const want = cmuFoldWanted() && !!settings.renderSkip && !!st.list?.isConnected;
-        const ready = want && Date.now() >= st.rsReadyAt;
+        if (!want) {
+            cmuStopVisible(st);
+            document.documentElement.removeAttribute('data-cmu-rs');
+            return;
+        }
+        if (!st.io && typeof IntersectionObserver === 'function') {
+            st.inView = new Set();
+            st.io = new IntersectionObserver((entries, observer) => {
+                if (st.io !== observer) return;
+                for (const entry of entries) {
+                    if (entry.isIntersecting && entry.target.parentElement===st.list) st.inView.add(entry.target);
+                    else st.inView.delete(entry.target);
+                }
+                if (!st.touching && !st.idleT) cmuCvSoon();
+            },{root:st.sc});
+            for (const el of st.list.children) cmuWatchGroup(st,el);
+        }
+        const ready = Date.now() >= st.rsReadyAt;
         clearTimeout(st.rsT);
         if (want && !ready) st.rsT = setTimeout(cmuRsSync, Math.max(50, st.rsReadyAt - Date.now() + 20));
         if (ready) cmuCvMark();
@@ -19098,18 +19210,21 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
     // 보이는 동안 걸린 묶음은 그 크기를 기억한 채 화면 밖으로 나가서 튀지 않는다. 스크롤을 멈췄을 때마다 다시 본다
     function cmuCvMark() {
         const st = cmuFoldState();
-        if (!st.list?.isConnected || !st.sc?.isConnected) return;
+        if (!st.list?.isConnected || !st.sc?.isConnected || !settings.renderSkip ||
+            st.touching || Date.now()<st.rsReadyAt || document.hidden) return;
         const now = Date.now();
         const sr = st.sc.getBoundingClientRect();
         let wait = 0;
-        for (const c of st.list.children) {
+        const mark = [];
+        for (const c of (st.io ? st.inView : st.list.children)) {
             if (!c.hasAttribute('data-message-group-id') || c.hasAttribute('data-cmu-fold') || c.hasAttribute('data-cmu-cv')) continue;
             const t = st.cvSeen.get(c);
             if (t === undefined) { st.cvSeen.set(c, now); wait = 1200; continue; }
             if (now - t < 1200) { wait = Math.max(wait, 1200 - (now - t)); continue; }
             const r = c.getBoundingClientRect();
-            if (r.height > 0 && r.bottom > sr.top && r.top < sr.bottom) c.setAttribute('data-cmu-cv', '');
+            if (r.height > 0 && r.bottom > sr.top && r.top < sr.bottom) mark.push(c);
         }
+        for (const c of mark) c.setAttribute('data-cmu-cv','');
         if (wait && !st.cvLater) st.cvLater = setTimeout(() => { st.cvLater = 0; cmuCvSoon(); }, wait + 50);
     }
     function cmuCvSoon() {
@@ -19202,6 +19317,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
             setAttrIfMissing(p2, 'data-cmu-wide-box', '1');
     }
     function cmuRouterAddGroup(group) {
+        CMU_FOLD?.roles?.delete(group);
         if (!(group instanceof HTMLElement) || !group.isConnected)
             return;
         if (!cmuMessageDomWorkWanted() || CMU_DOM_ROUTER.messageGroups.has(group))
@@ -20586,12 +20702,25 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         }
         scheduleRadiosondeRefresh(true);
     }
-    let cmuViewportFrame = 0;
+    let cmuViewportFrame = 0, cmuResizeTail = 0, cmuLastWidth = window.innerWidth;
     cmuListen(window, 'resize', () => {
         cmuViewportWidthCache = 0;
         if (cmuViewportFrame) return;
         cmuViewportFrame = requestAnimationFrame(() => {
         cmuViewportFrame = 0;
+        clearTimeout(cmuResizeTail);
+        if (window.innerWidth === cmuLastWidth) {
+            scheduleCmuMenuSwipeZonePosition();
+            scheduleComposerExpandSync();
+            scheduleCmuInputCounterSync();
+            cmuResizeTail = setTimeout(cmuResizeSettled,180);
+            return;
+        }
+        cmuLastWidth = window.innerWidth;
+        cmuResizeSettled();
+        });
+    }, { passive: true });
+    function cmuResizeSettled() {
         applyState();
         if (cmuUserNoteGuardActive())
             return;
@@ -20606,8 +20735,7 @@ ${qSwitch('chatListBranch','분기할 때 바로 기록','추가 요청 없이 �
         const input = findChatInput();
         if (input)
             ensureInlineBlocks(input);
-        });
-    }, { passive: true });
+    }
     try {
         cmuListen(window.visualViewport, 'resize', scheduleCmuMenuSwipeZonePosition, { passive: true });
         cmuListen(window.visualViewport, 'scroll', scheduleCmuMenuSwipeZonePosition, { passive: true });
@@ -24442,13 +24570,14 @@ ${CCL_COLORS.map(([key,,color])=>'[data-cmu-room-color="'+key+'"]{border-left:5p
   let paintTimer = 0;
 
   function schedulePaint(delay = 250) {
+    if (document.hidden) return;
     if (!enabled || !loaded.has(here().chatId)) return;
     clearTimeout(paintTimer);
     paintTimer = setTimeout(paint, delay);
   }
 
   function paint() {
-    if (!enabled || !loaded.has(here().chatId)) return;
+    if (!enabled || document.hidden || !loaded.has(here().chatId)) return;
     const h = here();
     const records = book(h.chatId);
     const reg = registry();
@@ -25426,7 +25555,7 @@ textarea:focus{background:var(--surface-2);box-shadow:inset 0 0 0 1.5px var(--pi
   let lastPath = location.pathname;
 
   function tick() {
-    if (!enabled || !here().chatId) return;
+    if (!enabled || document.hidden || !here().chatId) return;
     if (location.pathname !== activePath) { routeReset(); attach(); return; }
     if (!loaded.has(here().chatId)) return;
     injectHostStyle();
@@ -25510,6 +25639,7 @@ textarea:focus{background:var(--surface-2);box-shadow:inset 0 0 0 1.5px var(--pi
   function attach() {
     if (!here().chatId) return;
     bindSelection(); hookNetwork();
+    listen(document,'visibilitychange',()=>{ if (!document.hidden && enabled) { tick(); schedulePaint(80); } });
     // Register only after the module's listener registry has initialized.
     // These are disposed on route changes / when the feature is disabled.
     if (pageWindow.visualViewport) {
@@ -25543,6 +25673,7 @@ textarea:focus{background:var(--surface-2);box-shadow:inset 0 0 0 1.5px var(--pi
     enabled = true; generation++; activePath = location.pathname;
     settings.paint = baseSettings.get('pinset.paint') !== false;
     attach(); interval = window.setInterval(() => {
+      if (document.hidden) return;
       if (window.__crackPinsetRunning || document.getElementById('cpn-host-style')) { stop(); baseToast('독립 핀셋과 중복되어 통합 핀셋을 중단했어요. 독립본을 끄고 새로고침해 주세요.',{key:'pinset-duplicate',duration:9000}); return; }
       tick();
     },1000);
